@@ -1,0 +1,1032 @@
+2026-03-28 10:22:53,852 | INFO | Load Bloom: 8718
+2026-03-28 10:22:54,213 | INFO | Login success
+2026-03-28 10:22:54,239 | INFO | Loaded 36 RSS topics
+2026-03-28 10:22:54,239 | INFO | === START RSS CRAWLER V10 ===
+2026-03-28 10:22:54,239 | INFO | === START CRAWL 36 RSS ===
+2026-03-28 10:22:54,239 | INFO | [START] VnExpress - Thời sự
+2026-03-28 10:22:54,243 | INFO | [START] VnExpress - Kinh doanh
+2026-03-28 10:22:54,245 | INFO | [START] VnExpress - Thế giới
+2026-03-28 10:22:54,484 | INFO | [NEW] VnExpress - Thế giới | Thủ tướng Phạm Minh Chính hội kiến Tổng thống Putin
+2026-03-28 10:22:54,484 | INFO | [DONE] VnExpress - Thế giới | 1 bài mới
+2026-03-28 10:22:54,512 | INFO | [DONE] VnExpress - Kinh doanh | 0 bài mới
+2026-03-28 10:22:54,544 | INFO | [DONE] VnExpress - Thời sự | 0 bài mới
+2026-03-28 10:22:54,685 | INFO | [START] VnExpress - Giải trí
+2026-03-28 10:22:54,713 | INFO | [START] VnExpress - Sức khỏe
+2026-03-28 10:22:54,745 | INFO | [START] VnExpress - Giáo dục
+2026-03-28 10:22:54,902 | INFO | [DONE] VnExpress - Giải trí | 0 bài mới
+2026-03-28 10:22:54,954 | INFO | [DONE] VnExpress - Sức khỏe | 0 bài mới
+2026-03-28 10:22:54,992 | INFO | [DONE] VnExpress - Giáo dục | 0 bài mới
+2026-03-28 10:22:55,103 | INFO | [START] VnExpress - Công nghệ
+2026-03-28 10:22:55,155 | INFO | [START] VnExpress - Thể thao
+2026-03-28 10:22:55,193 | INFO | [START] Vietnamnet - Thời sự
+2026-03-28 10:22:55,343 | INFO | [NEW] VnExpress - Thể thao | VĐV Esports Ngô Công Anh: 'Bỏ cuộc không nằm trong từ điển của tôi'
+2026-03-28 10:22:55,343 | INFO | [DONE] VnExpress - Thể thao | 1 bài mới
+2026-03-28 10:22:55,543 | INFO | [START] Vietnamnet - Thế giới
+2026-03-28 10:22:55,610 | INFO | [DONE] VnExpress - Công nghệ | 0 bài mới
+2026-03-28 10:22:55,811 | INFO | [START] Vietnamnet - Kinh doanh
+2026-03-28 10:22:57,270 | INFO | [DONE] Vietnamnet - Thế giới | 0 bài mới
+2026-03-28 10:22:57,472 | INFO | [START] Vietnamnet - Công nghệ
+2026-03-28 10:22:58,824 | INFO | [DONE] Vietnamnet - Công nghệ | 0 bài mới
+2026-03-28 10:22:58,866 | INFO | [DONE] Vietnamnet - Kinh doanh | 0 bài mới
+2026-03-28 10:22:59,047 | INFO | [START] Vietnamnet - Đời sống
+2026-03-28 10:22:59,088 | INFO | [START] Vietnamnet - Giải trí
+2026-03-28 10:22:59,244 | INFO | [DONE] Vietnamnet - Thời sự | 0 bài mới
+2026-03-28 10:22:59,445 | INFO | [START] Vietnamnet - Giáo dục
+2026-03-28 10:23:01,842 | INFO | [DONE] Vietnamnet - Giải trí | 0 bài mới
+2026-03-28 10:23:02,060 | INFO | [START] Vietnamnet - Thể thao
+2026-03-28 10:23:02,519 | INFO | [DONE] Vietnamnet - Đời sống | 0 bài mới
+2026-03-28 10:23:02,681 | INFO | [DONE] Vietnamnet - Giáo dục | 0 bài mới
+2026-03-28 10:23:02,743 | INFO | [START] Người Đưa Tin - Thời sự
+2026-03-28 10:23:02,883 | INFO | [START] Người Đưa Tin - Pháp luật
+2026-03-28 10:23:03,907 | WARNING | [HTTP 404] https://nguoiduatin.vn/rss/thoi-su.rss
+2026-03-28 10:23:03,924 | ERROR | [FETCH FAIL] https://nguoiduatin.vn/rss/thoi-su.rss
+2026-03-28 10:23:03,945 | INFO | [START] Người Đưa Tin - Kinh doanh
+2026-03-28 10:23:04,008 | INFO | [DONE] Người Đưa Tin - Pháp luật | 0 bài mới
+2026-03-28 10:23:04,012 | INFO | [DONE] Vietnamnet - Thể thao | 0 bài mới
+2026-03-28 10:23:04,209 | INFO | [START] Người Đưa Tin - Giải trí
+2026-03-28 10:23:04,214 | INFO | [START] Tuổi Trẻ - Thời sự
+2026-03-28 10:23:04,341 | INFO | [DONE] Tuổi Trẻ - Thời sự | 0 bài mới
+2026-03-28 10:23:04,416 | WARNING | [HTTP 404] https://nguoiduatin.vn/rss/kinh-doanh.rss
+2026-03-28 10:23:04,418 | ERROR | [FETCH FAIL] https://nguoiduatin.vn/rss/kinh-doanh.rss
+2026-03-28 10:23:04,418 | INFO | [START] Tuổi Trẻ - Thế giới
+2026-03-28 10:23:04,541 | INFO | [START] Tuổi Trẻ - Kinh doanh
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Trump tuyên bố xem lại quan hệ với NATO
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chiến sự Trung Đông 28-3: Ông Trump đùa Hormuz là 'eo biển Trump'; Israel đánh c
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tin tức thế giới 28-3: Mỹ muốn sớm đàm phán với Iran, dự kiến kết thúc chiến sự 
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Báo Washington Post: Mỹ đã nã 850 tên lửa Tomahawk vào Iran, mỗi quả 3,6 triệu U
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran giải thích vì sao tân Lãnh tụ tối cao chưa xuất hiện công khai
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chủ tịch Cuba Miguel Diaz-Canel lên tiếng vụ 2 tàu viện trợ mất tích trên đường 
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nhật Bản 'rất tiếc' vì vụ cầm dao đột nhập đại sứ quán, Trung Quốc tuyên bố 'còn
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Vệ binh Cách mạng Hồi giáo Iran tuyên bố đóng cửa eo biển Hormuz, tàu thuyền qua
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Biến đổi khí hậu khiến Trái đất quay chậm lại
+2026-03-28 10:23:04,605 | INFO | [NEW] Tuổi Trẻ - Thế giới | Các nước vùng Vịnh 'thận trọng' theo sát đàm phán Mỹ - Iran
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nga bác tin ông Putin yêu cầu tài phiệt đóng góp tài chính cho chiến sự
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nhật Bản yêu cầu chuyển sang chuẩn giá dầu Brent để kiềm chế giá xăng tăng
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran dọa tấn công khách sạn chứa lính Mỹ, Israel không kích dồn dập Tehran
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Myanmar báo hiệu thay lãnh đạo quân đội trước thềm bầu tổng thống
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tổng thống Belarus tặng súng trường cho ông Kim Jong Un
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Thủ tướng rapper 35 tuổi của Nepal tuyên thệ nhậm chức
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Campuchia tạm ngưng xử phạt vi phạm giao thông đường bộ
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Hàng không Mỹ hỗn loạn, ông Trump ra lệnh trả lương cho nhân viên an ninh sân ba
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Các loại vũ khí của Iran tại eo biển Hormuz khiến Mỹ và đồng minh e dè
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Eo biển Hormuz: Tàu Thái Lan mắc cạn sau 2 tuần bị tấn công, tàu Malaysia được p
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nhật Bản cam kết đào tạo một nửa số nghiên cứu sinh tiến sĩ Việt Nam trong ngành
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran huy động hơn 1 triệu binh sĩ, lính tình nguyện đối phó nguy cơ Mỹ tấn công 
+2026-03-28 10:23:04,606 | INFO | [NEW] Tuổi Trẻ - Thế giới | Pháp họp trực tuyến với 35 quốc gia tìm cách khơi thông eo biển Hormuz
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Maduro liên tục ghi chép nhưng không phát biểu khi hầu tòa tại New York
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Mexico nói 2 tàu viện trợ mất liên lạc khi trên đường tới Cuba
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Lần đầu Việt Nam có sĩ quan đảm nhiệm vị trí tác chiến quân sự hỗn hợp tại UNISF
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Rộ tin Mỹ dự tính điều thêm 10.000 binh sĩ tới Trung Đông, tăng sức ép lên Iran
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Robot hình người Trung Quốc bứt tốc: Cuộc đua AI chạm ‘ranh giới nguy hiểm’
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Báo Mỹ: Iran quan tâm đàm phán nhưng chưa từng yêu cầu Mỹ dừng tấn công hạ tầng 
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chữ ký ông Trump sắp xuất hiện trên tiền giấy Mỹ, phá vỡ truyền thống 165 năm
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Đàm phán Mỹ - Iran: Lằn ranh đỏ chồng lằn ranh đỏ
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Liên hợp quốc sửa đổi kế hoạch để viện trợ nhiều hơn cho Cuba
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chiến sự Trung Đông sáng 27-3: Israel lo thiếu binh sĩ; Mỹ muốn đồng minh biết ơ
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tin tức thế giới 27-3: Mỹ nói đàm phán đang 'rất tốt', dừng tấn công cơ sở năng 
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Trump nói kiểm soát dầu của Iran là 'một lựa chọn'
+2026-03-28 10:23:04,607 | INFO | [NEW] Tuổi Trẻ - Thế giới | Quan chức Iran tiết lộ nội dung đề xuất của Mỹ, ông Trump giải thích 'món quà' c
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Giá dầu tăng 5%, ông Putin cảnh báo hậu quả xung đột Trung Đông như đại dịch COV
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tổng thống Putin khẳng định vui mừng chào đón Tổng Bí thư Tô Lâm sang thăm Nga
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Trump nói Iran 'van xin' thỏa thuận
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Báo Mỹ: Lầu Năm Góc cân nhắc chuyển nguồn cung vũ khí cho Ukraine để 'nuôi' cuộc
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tổng Bí thư Tô Lâm: Đưa Việt Nam thành trung tâm của đổi mới sáng tạo và chuyển 
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Mạnh tay với tình trạng lấn chiếm đất đai, xây dựng trái phép ở Mũi Né
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Israel tuyên bố đã tiêu diệt chỉ huy Hải quân Iran thực hiện phong tỏa eo biển H
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Hàn Quốc sắp triển khai ngân sách 'thời chiến' 17 tỉ USD
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Rộ tin Nga gửi drone cho Iran, Điện Kremlin lên tiếng
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tàu chở 1 triệu thùng dầu từ Nga bị drone tấn công gần bờ biển Thổ Nhĩ Kỳ
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran công bố 5 quốc gia 'thân thiện' được qua eo biển Hormuz
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Những rủi ro trong kịch bản của Mỹ với đảo Kharg của Iran, dù chiếm, phong tỏa h
+2026-03-28 10:23:04,608 | INFO | [NEW] Tuổi Trẻ - Thế giới | Trung Quốc cảnh báo Mỹ không nên xây cơ sở đạn dược tại Philippines
+2026-03-28 10:23:04,609 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chuyện gì đang xảy ra với giá vàng thế giới?
+2026-03-28 10:23:04,609 | INFO | [DONE] Tuổi Trẻ - Thế giới | 50 bài mới
+2026-03-28 10:23:04,680 | INFO | [DONE] Người Đưa Tin - Giải trí | 0 bài mới
+2026-03-28 10:23:04,732 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Triển khai sớm xăng sinh học E10RON95: Giảm áp lực nguồn cung và hạ nhiệt giá xă
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đơn hàng dồi dào, 3/4 doanh nghiệp ngành xây dựng tăng cả doanh thu và lợi nhuận
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Phó thủ tướng thường trực kỳ vọng Mỹ là nhà đầu tư tiên phong, đại sứ cho các tr
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đà Nẵng tăng tốc Khu thương mại tự do 1.881ha, tung loạt chính sách hút nhà đầu 
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hoàn Mỹ Sài Gòn triển khai đón bệnh cấp cứu chi phí 0 đồng
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Trung tâm Tài chính quốc tế TP.HCM xếp thứ 3 ASEAN, vào nhóm tăng tầm ảnh hưởng
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | 28 triệu/tháng vẫn có thể chưa phải nộp thuế thu nhập cá nhân
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Nhu cầu điện năng của Việt Nam được dự báo tiếp tục tăng trưởng ở mức cao
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | 'Ông lớn' công nghiệp của TP.HCM nộp ngân sách gần 2.760 tỉ đồng/năm
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | TP.HCM: Thu hút hơn 2,9 tỉ USD vốn FDI, doanh nghiệp mới tăng mạnh
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Giảm 10% giá dịch vụ hoa tiêu hàng hải cho tàu biển Việt Nam
+2026-03-28 10:23:04,733 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Apple chi thưởng 'khủng' giữ chân nhóm làm iPhone
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thị trường dạy tiếng Anh của Việt Nam tăng trưởng hơn 10% mỗi năm
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đề nghị Iran hỗ trợ tàu Việt Nam đi qua eo biển Hormuz
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Ông Trịnh Văn Quyết có phải là Chủ tịch Hội đồng quản trị FLC?
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Biến động Trung Đông khiến dòng vốn bất động sản dịch chuyển về Việt Nam, cần kh
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thứ trưởng Bộ Công Thương: Nếu một chỉ tiêu kinh tế của TP.HCM không đạt, cả nướ
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | VN-Index bất ngờ tăng mạnh cuối phiên
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Từ 1-4, dừng khai thác đường bay Hải Phòng - Cần Thơ
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Nhà máy thủy điện lớn nhất miền Nam giải bài toán nhiên liệu, vật liệu thi công
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thanh long, chanh leo, sầu riêng xuất khẩu sang EU đang bị kiểm soát thế nào?
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Nêu câu hỏi tại sao EVN phải đầu tư nhiều thế, chủ tịch nói nếu không đầu tư 5 n
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chủ tịch FLC Trịnh Văn Quyết: Du lịch và hàng không phải quấn quýt như đôi tình 
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Bí thư Đà Nẵng yêu cầu giải bài toán đẩy nhanh tiến độ các dự án trọng điểm
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Tàu biển quốc tế đưa 180 du khách cập cảng Quy Nhơn
+2026-03-28 10:23:04,734 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hệ sinh thái tiền mã hóa ONUS của Vương Lê Vĩnh Nhân đã huy động hàng tỉ USD từ 
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thủ tướng họp thúc đẩy tăng trưởng hai con số, tri ân doanh nghiệp
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Phó chủ tịch Đồng Nai Nguyễn Kim Long: Đồng Nai xứng tầm là thành phố trực thuộc
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Luật hóa nhiều ưu đãi phát triển nhà ở xã hội, nới điều kiện đăng ký mua nhà
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Không chạy theo sản lượng, tránh nguy cơ 'được mùa, mất giá' nông sản
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | GSM miễn phí thuê, đổi pin 3 năm cho tài xế Xanh SM Bike
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chứng khoán 27-3: Các chuyên gia nhận định về kịch bản chiến sự Iran sắp tới
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đọc nhanh 27-3: Giá dầu vọt lên, chứng khoán Mỹ 'rơi' hơn 500 điểm, dự báo VN-In
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Từ 0h sáng nay, không thu nhiều loại thuế xăng dầu
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chính phủ quyết định giảm một loạt thuế với xăng dầu, giá xăng giảm kỷ lục giữa 
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Tin tức sáng 27-3: Đề xuất hỗ trợ tối đa 50 triệu đồng/khu dân cư lắp thiết bị l
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Góc khuất cỗ máy ăn cắp bản quyền - Kỳ cuối: Phải chặt 'vòi bạch tuộc' ăn cắp bả
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Bộ Công Thương công bố mức giảm giá xăng mạnh nhất trước nay, lên tới hơn 5.600 
+2026-03-28 10:23:04,735 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Khởi công nhà máy điện khí LNG Hiệp Phước quy mô gần 19.000 tỉ đồng
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Giá dầu tăng 5%, ông Putin cảnh báo hậu quả xung đột Trung Đông như đại dịch COV
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hai ‘ông lớn’ dầu khí cài số lùi lợi nhuận năm 2026, vì sao không gây bất ngờ?
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thứ trưởng Bộ Công Thương: Nỗ lực triển khai ngay xăng sinh học trong tháng 4
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Tài xế Xanh SM Bike được miễn phí thuê, đổi pin 3 năm
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hội đồng quản trị Phốt pho Apatit Việt Nam 'không thể hoạt động' vì lãnh đạo bị 
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Khai mạc Lễ hội ẩm thực, món ngon, 'hé lộ' top 10 món ngon vùng miền bản sắc
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hộ kinh doanh có bắt buộc phải kê khai hàng tồn?
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Háo hức xem trình diễn xẻ cá ngừ 50kg, trải nghiệm ẩm thực 5 sao của ba miền
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Các hãng hàng không Việt Nam dừng khai thác, giảm tần suất nhiều đường bay
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đề xuất cho các hãng hàng không Việt Nam phụ thu nhiên liệu
+2026-03-28 10:23:04,736 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đề nghị giảm thuế, phí nhiên liệu, ổn định lãi suất trước cú sốc địa chính trị t
+2026-03-28 10:23:04,736 | INFO | [DONE] Tuổi Trẻ - Kinh doanh | 50 bài mới
+2026-03-28 10:23:04,809 | INFO | [START] Tuổi Trẻ - Giải trí
+2026-03-28 10:23:04,880 | INFO | [START] Tuổi Trẻ - Sức khỏe
+2026-03-28 10:23:04,897 | INFO | [DB INSERT] 52 rows
+2026-03-28 10:23:04,937 | INFO | [START] Tuổi Trẻ - Giáo dục
+2026-03-28 10:23:04,949 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:23:05,033 | INFO | [NEW] Tuổi Trẻ - Giải trí | Tác giả ‘Gánh mẹ’ ra ca khúc mới, lần đầu công bố 6 câu thơ từng cất đi
+2026-03-28 10:23:05,034 | INFO | [NEW] Tuổi Trẻ - Giải trí | Mỹ Tâm ra MV Độc ăn mừng phim Tài đạt 111 tỉ đồng, cảm ơn 1,5 triệu khán giả
+2026-03-28 10:23:05,034 | INFO | [NEW] Tuổi Trẻ - Giải trí | Sitcom Mỹ là cỗ máy in tiền, sitcom Việt chết yểu khi hết tiền tài trợ
+2026-03-28 10:23:05,034 | INFO | [NEW] Tuổi Trẻ - Giải trí | 'Táo kinh tế' Quang Thắng: 'Táo quân trở lại tháng 3 vì lỡ hẹn với khán giả dịp 
+2026-03-28 10:23:05,034 | INFO | [NEW] Tuổi Trẻ - Giải trí | Khi Phùng Khánh Linh, Wren Evans, Hoàng Dũng kể 1.001 chuyện riêng tư của mình c
+2026-03-28 10:23:05,034 | INFO | [NEW] Tuổi Trẻ - Giải trí | Trang Pháp xác nhận tham gia 'Tỷ tỷ đạp gió rẽ sóng' mùa 7 của Trung Quốc
+2026-03-28 10:23:05,034 | INFO | [NEW] Tuổi Trẻ - Giải trí | Phim trường Harry Potter siết chặt an ninh vì 'giáo sư Snape' bị dọa giết
+2026-03-28 10:23:05,034 | INFO | [NEW] Tuổi Trẻ - Giải trí | Taylor Swift và hôn phu Travis Kelce tình tứ tại iHeartRadio Music Awards 2026
+2026-03-28 10:23:05,035 | INFO | [NEW] Tuổi Trẻ - Giải trí | 'Hóa ra…' - cánh cửa mở vào vũ trụ âm nhạc mới của Grey D
+2026-03-28 10:23:05,035 | INFO | [NEW] Tuổi Trẻ - Giải trí | Fan chia rẽ vì Harry Potter của HBO: Người khóc 3 lần, kẻ chê nhạt nhòa
+2026-03-28 10:23:05,035 | INFO | [NEW] Tuổi Trẻ - Giải trí | Miss World kỷ niệm 75 năm tại Việt Nam, đương kim Hoa hậu Thế giới nhắc Ý Nhi
+2026-03-28 10:23:05,035 | INFO | [NEW] Tuổi Trẻ - Giải trí | 5 viên kim cương tai tiếng nhất thế giới: Lời nguyền, cái chết và những bí ẩn cò
+2026-03-28 10:23:05,035 | INFO | [NEW] Tuổi Trẻ - Giải trí | Không tổ chức Hoa hậu Hoàn vũ 2026, Thảo Nhi Lê hay Cẩm Ly sẽ thi Miss Cosmo?
+2026-03-28 10:23:05,035 | INFO | [NEW] Tuổi Trẻ - Giải trí | Nhạc sĩ Nguyễn Văn Chung buồn vì không còn mẹ để khoe khi nhận giải thưởng
+2026-03-28 10:23:05,035 | INFO | [NEW] Tuổi Trẻ - Giải trí | Sự cố rơi răng giả ở Miss Grand Thailand: Nhiều khán giả kêu gọi tôn trọng thí s
+2026-03-28 10:23:05,035 | INFO | [NEW] Tuổi Trẻ - Giải trí | Miss Grand International cảnh báo bị mạo danh
+2026-03-28 10:23:05,039 | INFO | [NEW] Tuổi Trẻ - Giải trí | Justin Bieber đánh nhau với Usher tại tiệc hậu Oscar?
+2026-03-28 10:23:05,039 | INFO | [NEW] Tuổi Trẻ - Giải trí | Studio 3 lên sóng VTV3: Khách mời theo tiêu chí 'đẹp - độc - đỉnh'
+2026-03-28 10:23:05,039 | INFO | [NEW] Tuổi Trẻ - Giải trí | Hơn 10 phút vỗ tay dành cho những nghệ sĩ ballet xuất sắc của Nga và Kẹp hạt dẻ 
+2026-03-28 10:23:05,039 | INFO | [NEW] Tuổi Trẻ - Giải trí | Châu Bùi xuất hiện tại Times Square
+2026-03-28 10:23:05,039 | INFO | [NEW] Tuổi Trẻ - Giải trí | Cháu ruột bịa chuyện Lưu Hiểu Khánh chết trong bể bơi Hoành Điếm
+2026-03-28 10:23:05,039 | INFO | [NEW] Tuổi Trẻ - Giải trí | Nhạc sĩ Nguyễn Văn Chung và ca sĩ Nguyễn Duyên Quỳnh hát mừng ngày 26-3
+2026-03-28 10:23:05,040 | INFO | [NEW] Tuổi Trẻ - Giải trí | Doraemon Movie 45 oanh tạc phòng vé Nhật, tiến sát doanh thu 2,5 tỉ yen
+2026-03-28 10:23:05,040 | INFO | [NEW] Tuổi Trẻ - Giải trí | Series Harry Potter tung trailer: Tạo hình giáo sư Snape gây tranh cãi gay gắt
+2026-03-28 10:23:05,040 | INFO | [NEW] Tuổi Trẻ - Giải trí | Timothée Chalamet: 'Chàng thơ' hàng đầu của giới trang sức kim cương
+2026-03-28 10:23:05,040 | INFO | [NEW] Tuổi Trẻ - Giải trí | 2 cặp diễn viên là vợ chồng ngoài đời lên phim làm vợ chồng tiếp, diễn như không
+2026-03-28 10:23:05,040 | INFO | [NEW] Tuổi Trẻ - Giải trí | Việt Nam đăng cai tổ chức Hoa hậu Thế giới Miss World lần thứ 73 năm 2026
+2026-03-28 10:23:05,040 | INFO | [NEW] Tuổi Trẻ - Giải trí | Tranh cãi vụ bắt cóc 'quá dễ dàng' trong phim Không giới hạn
+2026-03-28 10:23:05,040 | INFO | [NEW] Tuổi Trẻ - Giải trí | ‘Hồ ly không tuổi’ Kim Bum sẽ sang Việt Nam tổ chức fan meeting vào tháng 6
+2026-03-28 10:23:05,040 | INFO | [NEW] Tuổi Trẻ - Giải trí | MSB viết tiếp chương mới cho hành trình 35 năm
+2026-03-28 10:23:05,040 | INFO | [NEW] Tuổi Trẻ - Giải trí | Ác nữ Cha Joo Young hóa 'phản diện mạnh nhất lịch sử' trong Climax
+2026-03-28 10:23:05,041 | INFO | [NEW] Tuổi Trẻ - Giải trí | Spider-Man: Brand New Day là phim đầu tiên có trailer đạt 1 tỉ lượt xem
+2026-03-28 10:23:05,041 | INFO | [NEW] Tuổi Trẻ - Giải trí | Khi các nghệ sĩ gạo cội, diva, divo 'chơi' cùng gen Z
+2026-03-28 10:23:05,041 | INFO | [NEW] Tuổi Trẻ - Giải trí | 'Ai đưa em về' gây sốt toàn cầu
+2026-03-28 10:23:05,041 | INFO | [NEW] Tuổi Trẻ - Giải trí | Project Hail Mary của Ryan Gosling có màn ra mắt phòng vé lớn nhất năm 2026
+2026-03-28 10:23:05,041 | INFO | [NEW] Tuổi Trẻ - Giải trí | Di sản thời trang của con dâu Tổng thống Kennedy 'hồi sinh' trên sàn diễn
+2026-03-28 10:23:05,041 | INFO | [NEW] Tuổi Trẻ - Giải trí | Loạt chương trình mới đổ bộ VTV2, có chuyện nhà thời nay, hỏi bác sĩ trực tiếp t
+2026-03-28 10:23:05,041 | INFO | [NEW] Tuổi Trẻ - Giải trí | Châu Kiệt Luân trở lại chi 100 triệu Đài tệ cho MV mới
+2026-03-28 10:23:05,046 | INFO | [NEW] Tuổi Trẻ - Giải trí | Kiki's delivery service, kiệt tác điện ảnh của Studio Ghibli trở lại rạp Việt
+2026-03-28 10:23:05,046 | INFO | [NEW] Tuổi Trẻ - Giải trí | 12 mùa One Piece live-action trên Netflix: Xem đến khi già
+2026-03-28 10:23:05,047 | INFO | [NEW] Tuổi Trẻ - Giải trí | Lan Phương, Hồng Diễm và những diễn viên 'chết vai'
+2026-03-28 10:23:05,047 | INFO | [NEW] Tuổi Trẻ - Giải trí | Trương Lăng Hách thành 'tướng quân kem nền' vì trang điểm quá lố trong Trục Ngọc
+2026-03-28 10:23:05,047 | INFO | [NEW] Tuổi Trẻ - Giải trí | Hiện tượng phòng vé Hàn 'Dưới bóng điện hạ' đổ bộ rạp Việt
+2026-03-28 10:23:05,047 | INFO | [NEW] Tuổi Trẻ - Giải trí | Phim về cầu thủ Xuân Son sắp chiếu trên VTV
+2026-03-28 10:23:05,047 | INFO | [NEW] Tuổi Trẻ - Giải trí | Trailer Moana live-action ra mắt: Disney bị chỉ trích remake quá sớm vì tiền
+2026-03-28 10:23:05,047 | INFO | [NEW] Tuổi Trẻ - Giải trí | BTS không cứu được HYBE?
+2026-03-28 10:23:05,048 | INFO | [NEW] Tuổi Trẻ - Giải trí | Đạo diễn K-pop Demon Hunters ký hợp đồng 'khủng' với Netflix
+2026-03-28 10:23:05,048 | INFO | [NEW] Tuổi Trẻ - Giải trí | Đấu trường nam vương quốc tế 2026 khởi động: Cuộc thi nào mở màn?
+2026-03-28 10:23:05,049 | INFO | [NEW] Tuổi Trẻ - Giải trí | 7 xu hướng thời trang mùa xuân phủ sóng sàn diễn 2026
+2026-03-28 10:23:05,049 | INFO | [NEW] Tuổi Trẻ - Giải trí | Dàn nhạc Giao hưởng Quân đội ra mắt hoành tráng
+2026-03-28 10:23:05,049 | INFO | [DONE] Tuổi Trẻ - Giải trí | 50 bài mới
+2026-03-28 10:23:05,106 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sáng nay tư vấn tuyển sinh hướng nghiệp tại Cà Mau
+2026-03-28 10:23:05,106 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Trường đại học Kiến trúc TP.HCM giảm phương thức xét tuyển
+2026-03-28 10:23:05,107 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Lần đầu tiên có hội thi môn giáo dục thể chất cấp toàn quốc
+2026-03-28 10:23:05,107 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Các trường THPT chuyên Hà Nội công bố lịch thi lớp 10 năm học 2026-2027
+2026-03-28 10:23:05,108 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Ông Nguyễn Văn Phúc thôi giữ chức Thứ trưởng Bộ Giáo dục và Đào tạo
+2026-03-28 10:23:05,108 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Trường đại học Y khoa Phạm Ngọc Thạch tăng học phí cao nhất gần 47%, các trường 
+2026-03-28 10:23:05,109 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Di dời đại học ra ngoại thành - Kỳ 1: Chật vật xoay xở nội thành
+2026-03-28 10:23:05,109 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Khi ngọn lửa được thắp lên giữa lòng 'ngôi sao' tuổi trẻ
+2026-03-28 10:23:05,109 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên Văn Lang học 'viết sáng tạo' cùng nhà văn Nguyễn Đinh Khoa
+2026-03-28 10:23:05,110 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học đại học từ xa cho người bận rộn trong kỷ nguyên số
+2026-03-28 10:23:05,110 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Xếp hạng đại học QS 2026: Lộ diện nhiều gương mặt mới của Việt Nam
+2026-03-28 10:23:05,110 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Hơn 15.000 thí sinh dự đợt 1 kỳ thi năng lực chuyên biệt Trường ĐH Sư phạm TP.HC
+2026-03-28 10:23:05,110 | INFO | [NEW] Tuổi Trẻ - Giáo dục | TP.HCM dự kiến chuyển trụ sở UBND quận 12, Tân Phú cũ thành trường học
+2026-03-28 10:23:05,111 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Giám đốc ĐH Bách khoa Hà Nội khen thưởng nam SV đập mái tôn cứu người trong đám 
+2026-03-28 10:23:05,111 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Đề thi HS giỏi văn tỉnh Đắk Lắk 'sai chính tả' lan truyền trên mạng xã hội là gi
+2026-03-28 10:23:05,111 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 200 thí sinh thi chung kết ảnh Tuổi Xanh tại cảng cá Bình Châu
+2026-03-28 10:23:05,112 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nhu cầu nhân lực ngành truyền thông, PR ra sao?
+2026-03-28 10:23:05,112 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Báo Tuổi Trẻ tổ chức 3 Ngày hội 'Tự tin vào lớp 10' năm 2026
+2026-03-28 10:23:05,112 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Vụ 'tố' doanh nghiệp 'ép tăng ca' khi thực tập: Nhà trường, học sinh nói gì?
+2026-03-28 10:23:05,113 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Hà Nội: Hướng dẫn tuyển sinh đầu cấp theo bản đồ số
+2026-03-28 10:23:05,114 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Tuyển sinh vào lớp 10 THPT tại Thanh Hóa diễn ra ngày 5 và 6-6
+2026-03-28 10:23:05,114 | INFO | [NEW] Tuổi Trẻ - Giáo dục | TP.HCM chính thức chốt phương án tuyển sinh lớp 1, 6; Lớp 10 được đăng ký tối đa
+2026-03-28 10:23:05,114 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Hà Nội công bố lịch thi chi tiết vào lớp 10 năm học 2026-2027
+2026-03-28 10:23:05,115 | INFO | [NEW] Tuổi Trẻ - Giáo dục | TP.HCM 'chốt' ngày thi lớp 10 là 1 và 2-6-2026
+2026-03-28 10:23:05,115 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nam sinh đạt giải nhất học sinh giỏi tiếng Anh ở TP.HCM và bí quyết tự học để đạ
+2026-03-28 10:23:05,115 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Dạy thêm, học thêm: Siết vẫn 'nóng' vì gốc rễ là thi cử và bằng cấp
+2026-03-28 10:23:05,115 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Thi học sinh giỏi lớp 9 ở TP.HCM: 67 học sinh đoạt giải nhất
+2026-03-28 10:23:05,115 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 1 trường đại học cam kết hoàn 100% học phí nếu sinh viên không đạt điều kiện về 
+2026-03-28 10:23:05,116 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học sinh thiết kế xe lăn có thể leo cầu thang
+2026-03-28 10:23:05,116 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Huế: 'Thông tin cô giáo dùng thước gỗ đánh gãy tay học sinh là không đúng sự thậ
+2026-03-28 10:23:05,117 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học tại báo Tuổi Trẻ, sinh viên Văn Lang tổ chức tọa đàm 'thực chiến' cùng giám 
+2026-03-28 10:23:05,117 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Bị cáo buộc lạm thu hơn 1 tỉ, cựu Hiệu trưởng khóc khai 'dạy thêm vì học sinh, k
+2026-03-28 10:23:05,117 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Chi nửa tỉ đồng/người đãi ngộ, Đại học Kinh tế TP.HCM đẩy mạnh hút nhân tài
+2026-03-28 10:23:05,118 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Lần đầu tiên có quy định với nhà giáo làm việc toàn thời gian sau khi nghỉ hưu
+2026-03-28 10:23:05,118 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Trường phổ thông Năng khiếu công bố đề minh họa thi lớp 10
+2026-03-28 10:23:05,118 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Từ sự tin tưởng của phụ huynh đến thành công của học sinh
+2026-03-28 10:23:05,119 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên nhiều trường được nghỉ lễ 30-4 tới 9 ngày
+2026-03-28 10:23:05,119 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nam sinh bỏ kinh tế, trúng tuyển tiến sĩ nhân học tại UC Berkeley
+2026-03-28 10:23:05,119 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Phụ huynh bức xúc với phí cấp chứng nhận học bơi, trường nói gì?
+2026-03-28 10:23:05,119 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Thủ khoa phá mọi kỷ lục thi đánh giá tư duy: Tự học và luyện đề trên mạng
+2026-03-28 10:23:05,120 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên làm khẩu trang đi mưa chống mờ kính
+2026-03-28 10:23:05,120 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Những người trẻ chọn nghề 'treo mình' lên trời
+2026-03-28 10:23:05,120 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên phản ánh đi thực tập bị ép tăng ca, nhà trường lên tiếng
+2026-03-28 10:23:05,120 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Quyền Bộ trưởng Hoàng Minh Sơn trả lời cử tri về việc xác nhận học bạ thay cấp b
+2026-03-28 10:23:05,121 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nữ sinh lớp 8 ở Đồng Nai bị đánh hội đồng, công an vào cuộc
+2026-03-28 10:23:05,121 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Cựu hiệu trưởng ở Hà Nội ra tòa vì lạm thu tiền dạy thêm từ 13 năm trước
+2026-03-28 10:23:05,121 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Thủ khoa thi đánh giá tư duy đạt điểm xô đổ mọi kỷ lục
+2026-03-28 10:23:05,122 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học sinh rơi nước mắt tại tượng đài Giọt nước trong tiết học liên môn
+2026-03-28 10:23:05,122 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 200 học sinh vào chung kết hội thi ảnh Tuổi Xanh 2026
+2026-03-28 10:23:05,122 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 'Đừng xem IELTS là mục tiêu ngắn hạn chỉ phục vụ cho tuyển sinh'
+2026-03-28 10:23:05,123 | INFO | [DONE] Tuổi Trẻ - Giáo dục | 50 bài mới
+2026-03-28 10:23:05,157 | INFO | [DONE] Tuổi Trẻ - Sức khỏe | 0 bài mới
+2026-03-28 10:23:05,250 | INFO | [START] Thanh Niên - Thời sự
+2026-03-28 10:23:05,266 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:23:05,323 | INFO | [START] Thanh Niên - Thế giới
+2026-03-28 10:23:05,357 | INFO | [START] Thanh Niên - Giải trí
+2026-03-28 10:23:05,368 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:23:05,815 | INFO | [DONE] Thanh Niên - Thời sự | 0 bài mới
+2026-03-28 10:23:05,903 | INFO | [DONE] Thanh Niên - Giải trí | 0 bài mới
+2026-03-28 10:23:05,936 | INFO | [DONE] Thanh Niên - Thế giới | 0 bài mới
+2026-03-28 10:23:06,016 | INFO | [START] Thanh Niên - Giáo dục
+2026-03-28 10:23:06,104 | INFO | [START] Thanh Niên - Công nghệ
+2026-03-28 10:23:06,137 | INFO | [START] Tiền Phong - Thời sự
+2026-03-28 10:23:06,443 | INFO | [DONE] Thanh Niên - Giáo dục | 0 bài mới
+2026-03-28 10:23:06,471 | INFO | [DONE] Tiền Phong - Thời sự | 0 bài mới
+2026-03-28 10:23:06,549 | INFO | [DONE] Thanh Niên - Công nghệ | 0 bài mới
+2026-03-28 10:23:06,650 | INFO | [START] Tiền Phong - Pháp luật
+2026-03-28 10:23:06,672 | INFO | [START] Tiền Phong - Kinh tế
+2026-03-28 10:23:06,750 | INFO | [START] Tiền Phong - Giáo dục
+2026-03-28 10:23:06,936 | INFO | [DONE] Tiền Phong - Kinh tế | 0 bài mới
+2026-03-28 10:23:06,995 | INFO | [DONE] Tiền Phong - Pháp luật | 0 bài mới
+2026-03-28 10:23:07,107 | INFO | [DONE] Tiền Phong - Giáo dục | 0 bài mới
+2026-03-28 10:23:07,137 | INFO | [START] Tiền Phong - Giải trí
+2026-03-28 10:23:07,436 | INFO | [DONE] Tiền Phong - Giải trí | 0 bài mới
+2026-03-28 10:23:07,637 | INFO | === DONE | 202 bài | 13.4s ===
+2026-03-28 10:28:07,737 | INFO | === START CRAWL 36 RSS ===
+2026-03-28 10:28:07,738 | INFO | [START] VnExpress - Thời sự
+2026-03-28 10:28:07,738 | INFO | [START] VnExpress - Kinh doanh
+2026-03-28 10:28:07,738 | INFO | [START] VnExpress - Thế giới
+2026-03-28 10:28:07,929 | INFO | [DONE] VnExpress - Thế giới | 0 bài mới
+2026-03-28 10:28:07,957 | INFO | [DONE] VnExpress - Kinh doanh | 0 bài mới
+2026-03-28 10:28:07,993 | INFO | [DONE] VnExpress - Thời sự | 0 bài mới
+2026-03-28 10:28:08,130 | INFO | [START] VnExpress - Giải trí
+2026-03-28 10:28:08,157 | INFO | [START] VnExpress - Sức khỏe
+2026-03-28 10:28:08,194 | INFO | [START] VnExpress - Giáo dục
+2026-03-28 10:28:08,328 | INFO | [DONE] VnExpress - Sức khỏe | 0 bài mới
+2026-03-28 10:28:08,435 | INFO | [DONE] VnExpress - Giáo dục | 0 bài mới
+2026-03-28 10:28:08,528 | INFO | [START] VnExpress - Công nghệ
+2026-03-28 10:28:08,636 | INFO | [START] VnExpress - Thể thao
+2026-03-28 10:28:08,677 | INFO | [DONE] VnExpress - Giải trí | 0 bài mới
+2026-03-28 10:28:08,875 | INFO | [DONE] VnExpress - Thể thao | 0 bài mới
+2026-03-28 10:28:08,878 | INFO | [START] Vietnamnet - Thời sự
+2026-03-28 10:28:08,990 | INFO | [DONE] VnExpress - Công nghệ | 0 bài mới
+2026-03-28 10:28:09,075 | INFO | [START] Vietnamnet - Thế giới
+2026-03-28 10:28:09,191 | INFO | [START] Vietnamnet - Kinh doanh
+2026-03-28 10:28:10,247 | INFO | [DONE] Vietnamnet - Thời sự | 0 bài mới
+2026-03-28 10:28:10,449 | INFO | [START] Vietnamnet - Công nghệ
+2026-03-28 10:28:11,445 | INFO | [DONE] Vietnamnet - Công nghệ | 0 bài mới
+2026-03-28 10:28:11,494 | INFO | [DONE] Vietnamnet - Thế giới | 0 bài mới
+2026-03-28 10:28:11,660 | INFO | [START] Vietnamnet - Đời sống
+2026-03-28 10:28:11,701 | INFO | [START] Vietnamnet - Giải trí
+2026-03-28 10:28:11,812 | INFO | [NEW] Vietnamnet - Kinh doanh | Lương 18 triệu, không du lịch, ít mua sắm: 7 năm chỉ tiết kiệm được 350 triệu
+2026-03-28 10:28:11,819 | INFO | [DONE] Vietnamnet - Kinh doanh | 1 bài mới
+2026-03-28 10:28:12,020 | INFO | [START] Vietnamnet - Giáo dục
+2026-03-28 10:28:14,043 | INFO | [DONE] Vietnamnet - Đời sống | 0 bài mới
+2026-03-28 10:28:14,260 | INFO | [START] Vietnamnet - Thể thao
+2026-03-28 10:28:14,340 | INFO | [DONE] Vietnamnet - Giải trí | 0 bài mới
+2026-03-28 10:28:14,545 | INFO | [START] Người Đưa Tin - Thời sự
+2026-03-28 10:28:14,739 | INFO | [DONE] Vietnamnet - Giáo dục | 0 bài mới
+2026-03-28 10:28:14,941 | INFO | [START] Người Đưa Tin - Pháp luật
+2026-03-28 10:28:15,513 | WARNING | [HTTP 404] https://nguoiduatin.vn/rss/thoi-su.rss
+2026-03-28 10:28:15,535 | ERROR | [FETCH FAIL] https://nguoiduatin.vn/rss/thoi-su.rss
+2026-03-28 10:28:15,551 | INFO | [DONE] Vietnamnet - Thể thao | 0 bài mới
+2026-03-28 10:28:15,551 | INFO | [START] Người Đưa Tin - Kinh doanh
+2026-03-28 10:28:15,580 | INFO | [DONE] Người Đưa Tin - Pháp luật | 0 bài mới
+2026-03-28 10:28:15,752 | INFO | [START] Người Đưa Tin - Giải trí
+2026-03-28 10:28:15,781 | INFO | [START] Tuổi Trẻ - Thời sự
+2026-03-28 10:28:16,102 | INFO | [NEW] Tuổi Trẻ - Thời sự | Đề xuất trình Quốc hội quy định 24-11 là 'Ngày Văn hóa Việt Nam', được nghỉ lễ, 
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Thời tiết hôm nay 28-3: Nam Bộ nóng thêm, Bắc Bộ nóng ẩm
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Tin tức sáng 28-3: TP.HCM phấn đấu vào top 50 đô thị thông minh thế giới 
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Khánh Hòa yêu cầu rà soát, xử lý dứt điểm sai phạm khai thác khoáng sản sau 
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Ông Trần Duy Đông tiếp tục làm Chủ tịch UBND tỉnh Phú Thọ
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Ông Võ Trọng Hải được bầu làm Chủ tịch UBND tỉnh Nghệ An
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Nam công nhân thoát chết trong gang tấc khi tấm thép rơi xuống đường sau vụ tai 
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Người dùng súng bắn chết mẹ vợ và tài xế taxi bị khởi tố và bắt tạm giam
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Ông Hoàng Giang làm Chủ tịch HĐND tỉnh Lào Cai, ông Nguyễn Tuấn Anh tái đắc cử C
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Điều động đại tá Nguyễn Thành Long làm Phó giám đốc Công an tỉnh Quảng Ngãi
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Bầu nhiều chức danh lãnh đạo chủ chốt tại tỉnh Bắc Ninh
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Làm 19 tuyến metro 86 tỉ USD, lãnh đạo Hà Nội nói gì về cách huy động vốn
+2026-03-28 10:28:16,103 | INFO | [NEW] Tuổi Trẻ - Thời sự | Xác nhận 500 người trúng cử có đủ tư cách đại biểu Quốc hội khóa XVI
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Phó bí thư Thành ủy TP.HCM Đặng Minh Thông tiếp đoàn công tác Bộ Tư lệnh Cảnh sá
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | TP.HCM: Thu hút hơn 2,9 tỉ USD vốn FDI, doanh nghiệp mới tăng mạnh
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Ngày đêm trên công trường vành đai 3 TP.HCM: 14,7km cầu cạn đã hiện rõ
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Liên tiếp cá rồng biển xuất hiện gần bờ: Chuyên gia nói gì?
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Giảm 10% giá dịch vụ hoa tiêu hàng hải cho tàu biển Việt Nam
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Bầu ông Trương Cảnh Tuyên làm Chủ tịch UBND TP Cần Thơ
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Thông tin thiếu niên 13 tuổi bị rạch mặt, cắt gân tay ở Huế là tin giả
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Quảng Ngãi khen thưởng 259 tập thể, cá nhân sau khi bầu cử thành công
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Chính thức mở cảng Bến Đình ở Lý Sơn tiếp nhận tàu trong và ngoài nước
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Bắt đối tượng lừa đảo làm giấy tờ đất ở Phú Quốc, chiếm đoạt 2,8 tỉ đồng
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Đồng Nai hỗ trợ Quảng Trị xây nhà thờ cho 'người mở cõi phương Nam' Nguyễn Hữu C
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Đề nghị Iran hỗ trợ tàu Việt Nam đi qua eo biển Hormuz
+2026-03-28 10:28:16,104 | INFO | [NEW] Tuổi Trẻ - Thời sự | Lý do tài xế taxi bị bắn chết khi chở khách từ Đà Nẵng về Quảng Trị 'nói chuyện'
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Ông Nguyễn Văn Phúc thôi giữ chức Thứ trưởng Bộ Giáo dục và Đào tạo
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Biến động Trung Đông khiến dòng vốn bất động sản dịch chuyển về Việt Nam, cần kh
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Hơn 18km cao tốc Biên Hòa - Vũng Tàu dự định thông xe nhưng còn nhiều vướng mắc
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Ông Đồng Văn Thanh tái đắc cử Chủ tịch HĐND TP Cần Thơ
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Hoàn thiện thể chế để TOD thành động lực phát triển đô thị bền vững ở TP.HCM
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Thứ trưởng Bộ Công Thương: Nếu một chỉ tiêu kinh tế của TP.HCM không đạt, cả nướ
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Phú Thọ tổ chức bắn pháo hoa tầm cao dịp giỗ Tổ Hùng Vương
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Nhiều ý kiến đề xuất nghiên cứu xây dựng trục đại lộ sông Hồng bám sát mép sông
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Văn kiện Đại hội XIV của Đảng thể hiện tầm nhìn phát triển dài hạn, toàn diện, x
+2026-03-28 10:28:16,105 | INFO | [NEW] Tuổi Trẻ - Thời sự | Chi phí cấy ghép implant nha khoa nước ngoài 5.000 USD, Việt Nam chỉ hơn 1.000 U
+2026-03-28 10:28:16,106 | INFO | [NEW] Tuổi Trẻ - Thời sự | Chuyện chưa kể nhà máy sửa tiêm kích hiện đại Việt Nam - Kỳ 2: 'Trẻ hóa' máy bay
+2026-03-28 10:28:16,106 | INFO | [NEW] Tuổi Trẻ - Thời sự | 10 triệu tín đồ các tôn giáo địa bàn Quân khu 7 góp sức to lớn bảo vệ Tổ quốc
+2026-03-28 10:28:16,106 | INFO | [NEW] Tuổi Trẻ - Thời sự | Nêu câu hỏi tại sao EVN phải đầu tư nhiều thế, chủ tịch nói nếu không đầu tư 5 n
+2026-03-28 10:28:16,106 | INFO | [NEW] Tuổi Trẻ - Thời sự | Ông Nguyễn Hồng Phong được bầu giữ chức Chủ tịch HĐND tỉnh Thanh Hóa
+2026-03-28 10:28:16,106 | INFO | [NEW] Tuổi Trẻ - Thời sự | Đề xuất dừng xuất cảnh, cắt điện, nước cưỡng chế xử phạt vi phạm hành chính: Các
+2026-03-28 10:28:16,106 | INFO | [NEW] Tuổi Trẻ - Thời sự | Bí thư Đà Nẵng yêu cầu giải bài toán đẩy nhanh tiến độ các dự án trọng điểm
+2026-03-28 10:28:16,106 | INFO | [NEW] Tuổi Trẻ - Thời sự | Cảnh sát giao thông dùng xe đặc chủng đưa nữ sinh bị ngất xỉu bên đường đi cấp c
+2026-03-28 10:28:16,106 | INFO | [NEW] Tuổi Trẻ - Thời sự | Chủ tịch UBND tỉnh Khánh Hòa được bầu làm Bí thư Tỉnh ủy
+2026-03-28 10:28:16,106 | INFO | [NEW] Tuổi Trẻ - Thời sự | Đêm khuya giả công an 'xử phạt', nhóm thanh niên sa lưới
+2026-03-28 10:28:16,107 | INFO | [NEW] Tuổi Trẻ - Thời sự | Di dời đại học ra ngoại thành - Kỳ 1: Chật vật xoay xở nội thành
+2026-03-28 10:28:16,107 | INFO | [NEW] Tuổi Trẻ - Thời sự | Thủ tướng họp thúc đẩy tăng trưởng hai con số, tri ân doanh nghiệp
+2026-03-28 10:28:16,107 | INFO | [NEW] Tuổi Trẻ - Thời sự | Từ Đà Nẵng về Quảng Trị 'nói chuyện' với vợ, bắn chết mẹ vợ và sát hại tài xế ta
+2026-03-28 10:28:16,107 | INFO | [NEW] Tuổi Trẻ - Thời sự | Phó chủ tịch Đồng Nai Nguyễn Kim Long: Đồng Nai xứng tầm là thành phố trực thuộc
+2026-03-28 10:28:16,107 | INFO | [NEW] Tuổi Trẻ - Thời sự | Dòng xe ken đặc trên cầu Kênh Tẻ sau tai nạn giữa xe đầu kéo và xe rác khiến tài
+2026-03-28 10:28:16,107 | INFO | [DONE] Tuổi Trẻ - Thời sự | 50 bài mới
+2026-03-28 10:28:16,174 | WARNING | [HTTP 404] https://nguoiduatin.vn/rss/kinh-doanh.rss
+2026-03-28 10:28:16,177 | ERROR | [FETCH FAIL] https://nguoiduatin.vn/rss/kinh-doanh.rss
+2026-03-28 10:28:16,177 | INFO | [START] Tuổi Trẻ - Thế giới
+2026-03-28 10:28:16,280 | INFO | [DONE] Người Đưa Tin - Giải trí | 0 bài mới
+2026-03-28 10:28:16,307 | INFO | [START] Tuổi Trẻ - Kinh doanh
+2026-03-28 10:28:16,362 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Trump tuyên bố xem lại quan hệ với NATO
+2026-03-28 10:28:16,362 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chiến sự Trung Đông 28-3: Ông Trump đùa Hormuz là 'eo biển Trump'; Israel đánh c
+2026-03-28 10:28:16,362 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tin tức thế giới 28-3: Mỹ muốn sớm đàm phán với Iran, dự kiến kết thúc chiến sự 
+2026-03-28 10:28:16,362 | INFO | [NEW] Tuổi Trẻ - Thế giới | Báo Washington Post: Mỹ đã nã 850 tên lửa Tomahawk vào Iran, mỗi quả 3,6 triệu U
+2026-03-28 10:28:16,362 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran giải thích vì sao tân Lãnh tụ tối cao chưa xuất hiện công khai
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chủ tịch Cuba Miguel Diaz-Canel lên tiếng vụ 2 tàu viện trợ mất tích trên đường 
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nhật Bản 'rất tiếc' vì vụ cầm dao đột nhập đại sứ quán, Trung Quốc tuyên bố 'còn
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Vệ binh Cách mạng Hồi giáo Iran tuyên bố đóng cửa eo biển Hormuz, tàu thuyền qua
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Biến đổi khí hậu khiến Trái đất quay chậm lại
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Các nước vùng Vịnh 'thận trọng' theo sát đàm phán Mỹ - Iran
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nga bác tin ông Putin yêu cầu tài phiệt đóng góp tài chính cho chiến sự
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nhật Bản yêu cầu chuyển sang chuẩn giá dầu Brent để kiềm chế giá xăng tăng
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran dọa tấn công khách sạn chứa lính Mỹ, Israel không kích dồn dập Tehran
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Myanmar báo hiệu thay lãnh đạo quân đội trước thềm bầu tổng thống
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tổng thống Belarus tặng súng trường cho ông Kim Jong Un
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Thủ tướng rapper 35 tuổi của Nepal tuyên thệ nhậm chức
+2026-03-28 10:28:16,363 | INFO | [NEW] Tuổi Trẻ - Thế giới | Campuchia tạm ngưng xử phạt vi phạm giao thông đường bộ
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Hàng không Mỹ hỗn loạn, ông Trump ra lệnh trả lương cho nhân viên an ninh sân ba
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Các loại vũ khí của Iran tại eo biển Hormuz khiến Mỹ và đồng minh e dè
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Eo biển Hormuz: Tàu Thái Lan mắc cạn sau 2 tuần bị tấn công, tàu Malaysia được p
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nhật Bản cam kết đào tạo một nửa số nghiên cứu sinh tiến sĩ Việt Nam trong ngành
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran huy động hơn 1 triệu binh sĩ, lính tình nguyện đối phó nguy cơ Mỹ tấn công 
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Pháp họp trực tuyến với 35 quốc gia tìm cách khơi thông eo biển Hormuz
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Maduro liên tục ghi chép nhưng không phát biểu khi hầu tòa tại New York
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Mexico nói 2 tàu viện trợ mất liên lạc khi trên đường tới Cuba
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Lần đầu Việt Nam có sĩ quan đảm nhiệm vị trí tác chiến quân sự hỗn hợp tại UNISF
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Rộ tin Mỹ dự tính điều thêm 10.000 binh sĩ tới Trung Đông, tăng sức ép lên Iran
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Robot hình người Trung Quốc bứt tốc: Cuộc đua AI chạm ‘ranh giới nguy hiểm’
+2026-03-28 10:28:16,364 | INFO | [NEW] Tuổi Trẻ - Thế giới | Báo Mỹ: Iran quan tâm đàm phán nhưng chưa từng yêu cầu Mỹ dừng tấn công hạ tầng 
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chữ ký ông Trump sắp xuất hiện trên tiền giấy Mỹ, phá vỡ truyền thống 165 năm
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Đàm phán Mỹ - Iran: Lằn ranh đỏ chồng lằn ranh đỏ
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Liên hợp quốc sửa đổi kế hoạch để viện trợ nhiều hơn cho Cuba
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chiến sự Trung Đông sáng 27-3: Israel lo thiếu binh sĩ; Mỹ muốn đồng minh biết ơ
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tin tức thế giới 27-3: Mỹ nói đàm phán đang 'rất tốt', dừng tấn công cơ sở năng 
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Trump nói kiểm soát dầu của Iran là 'một lựa chọn'
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Quan chức Iran tiết lộ nội dung đề xuất của Mỹ, ông Trump giải thích 'món quà' c
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Giá dầu tăng 5%, ông Putin cảnh báo hậu quả xung đột Trung Đông như đại dịch COV
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tổng thống Putin khẳng định vui mừng chào đón Tổng Bí thư Tô Lâm sang thăm Nga
+2026-03-28 10:28:16,365 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Trump nói Iran 'van xin' thỏa thuận
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Báo Mỹ: Lầu Năm Góc cân nhắc chuyển nguồn cung vũ khí cho Ukraine để 'nuôi' cuộc
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tổng Bí thư Tô Lâm: Đưa Việt Nam thành trung tâm của đổi mới sáng tạo và chuyển 
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Mạnh tay với tình trạng lấn chiếm đất đai, xây dựng trái phép ở Mũi Né
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Israel tuyên bố đã tiêu diệt chỉ huy Hải quân Iran thực hiện phong tỏa eo biển H
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Hàn Quốc sắp triển khai ngân sách 'thời chiến' 17 tỉ USD
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Rộ tin Nga gửi drone cho Iran, Điện Kremlin lên tiếng
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tàu chở 1 triệu thùng dầu từ Nga bị drone tấn công gần bờ biển Thổ Nhĩ Kỳ
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran công bố 5 quốc gia 'thân thiện' được qua eo biển Hormuz
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Những rủi ro trong kịch bản của Mỹ với đảo Kharg của Iran, dù chiếm, phong tỏa h
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Trung Quốc cảnh báo Mỹ không nên xây cơ sở đạn dược tại Philippines
+2026-03-28 10:28:16,366 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chuyện gì đang xảy ra với giá vàng thế giới?
+2026-03-28 10:28:16,366 | INFO | [DONE] Tuổi Trẻ - Thế giới | 50 bài mới
+2026-03-28 10:28:16,481 | INFO | [START] Tuổi Trẻ - Giải trí
+2026-03-28 10:28:16,496 | INFO | [DB INSERT] 51 rows
+2026-03-28 10:28:16,526 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đà Nẵng tăng tốc Khu thương mại tự do 1.881ha, tung loạt chính sách hút nhà đầu 
+2026-03-28 10:28:16,526 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Trung tâm Tài chính quốc tế TP.HCM xếp thứ 3 ASEAN, vào nhóm tăng tầm ảnh hưởng
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | 28 triệu/tháng vẫn có thể chưa phải nộp thuế thu nhập cá nhân
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Nhu cầu điện năng của Việt Nam được dự báo tiếp tục tăng trưởng ở mức cao
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | 'Ông lớn' công nghiệp của TP.HCM nộp ngân sách gần 2.760 tỉ đồng/năm
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | TP.HCM: Thu hút hơn 2,9 tỉ USD vốn FDI, doanh nghiệp mới tăng mạnh
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Giảm 10% giá dịch vụ hoa tiêu hàng hải cho tàu biển Việt Nam
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Apple chi thưởng 'khủng' giữ chân nhóm làm iPhone
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thị trường dạy tiếng Anh của Việt Nam tăng trưởng hơn 10% mỗi năm
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đề nghị Iran hỗ trợ tàu Việt Nam đi qua eo biển Hormuz
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Ông Trịnh Văn Quyết có phải là Chủ tịch Hội đồng quản trị FLC?
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Biến động Trung Đông khiến dòng vốn bất động sản dịch chuyển về Việt Nam, cần kh
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thứ trưởng Bộ Công Thương: Nếu một chỉ tiêu kinh tế của TP.HCM không đạt, cả nướ
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | VN-Index bất ngờ tăng mạnh cuối phiên
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Từ 1-4, dừng khai thác đường bay Hải Phòng - Cần Thơ
+2026-03-28 10:28:16,527 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Nhà máy thủy điện lớn nhất miền Nam giải bài toán nhiên liệu, vật liệu thi công
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thanh long, chanh leo, sầu riêng xuất khẩu sang EU đang bị kiểm soát thế nào?
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Nêu câu hỏi tại sao EVN phải đầu tư nhiều thế, chủ tịch nói nếu không đầu tư 5 n
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chủ tịch FLC Trịnh Văn Quyết: Du lịch và hàng không phải quấn quýt như đôi tình 
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Bí thư Đà Nẵng yêu cầu giải bài toán đẩy nhanh tiến độ các dự án trọng điểm
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Tàu biển quốc tế đưa 180 du khách cập cảng Quy Nhơn
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hệ sinh thái tiền mã hóa ONUS của Vương Lê Vĩnh Nhân đã huy động hàng tỉ USD từ 
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thủ tướng họp thúc đẩy tăng trưởng hai con số, tri ân doanh nghiệp
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Phó chủ tịch Đồng Nai Nguyễn Kim Long: Đồng Nai xứng tầm là thành phố trực thuộc
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Luật hóa nhiều ưu đãi phát triển nhà ở xã hội, nới điều kiện đăng ký mua nhà
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Không chạy theo sản lượng, tránh nguy cơ 'được mùa, mất giá' nông sản
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | GSM miễn phí thuê, đổi pin 3 năm cho tài xế Xanh SM Bike
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chứng khoán 27-3: Các chuyên gia nhận định về kịch bản chiến sự Iran sắp tới
+2026-03-28 10:28:16,528 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đọc nhanh 27-3: Giá dầu vọt lên, chứng khoán Mỹ 'rơi' hơn 500 điểm, dự báo VN-In
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Từ 0h sáng nay, không thu nhiều loại thuế xăng dầu
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chính phủ quyết định giảm một loạt thuế với xăng dầu, giá xăng giảm kỷ lục giữa 
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Tin tức sáng 27-3: Đề xuất hỗ trợ tối đa 50 triệu đồng/khu dân cư lắp thiết bị l
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Góc khuất cỗ máy ăn cắp bản quyền - Kỳ cuối: Phải chặt 'vòi bạch tuộc' ăn cắp bả
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Bộ Công Thương công bố mức giảm giá xăng mạnh nhất trước nay, lên tới hơn 5.600 
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Khởi công nhà máy điện khí LNG Hiệp Phước quy mô gần 19.000 tỉ đồng
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Giá dầu tăng 5%, ông Putin cảnh báo hậu quả xung đột Trung Đông như đại dịch COV
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hai ‘ông lớn’ dầu khí cài số lùi lợi nhuận năm 2026, vì sao không gây bất ngờ?
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thứ trưởng Bộ Công Thương: Nỗ lực triển khai ngay xăng sinh học trong tháng 4
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Tài xế Xanh SM Bike được miễn phí thuê, đổi pin 3 năm
+2026-03-28 10:28:16,529 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hội đồng quản trị Phốt pho Apatit Việt Nam 'không thể hoạt động' vì lãnh đạo bị 
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Khai mạc Lễ hội ẩm thực, món ngon, 'hé lộ' top 10 món ngon vùng miền bản sắc
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hộ kinh doanh có bắt buộc phải kê khai hàng tồn?
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Háo hức xem trình diễn xẻ cá ngừ 50kg, trải nghiệm ẩm thực 5 sao của ba miền
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Các hãng hàng không Việt Nam dừng khai thác, giảm tần suất nhiều đường bay
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đề xuất cho các hãng hàng không Việt Nam phụ thu nhiên liệu
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đề nghị giảm thuế, phí nhiên liệu, ổn định lãi suất trước cú sốc địa chính trị t
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Ngành nông nghiệp báo cáo Thủ tướng giải pháp ứng phó với tác động do xung đột ở
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Doanh nghiệp bất động sản 'gánh lãi', tăng ưu đãi để kích cầu
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thiếu cát và nhựa đường, dự án kênh Tham Lương - Bến Cát bị đe dọa tiến độ
+2026-03-28 10:28:16,530 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chuyện gì đang xảy ra với giá vàng thế giới?
+2026-03-28 10:28:16,531 | INFO | [DONE] Tuổi Trẻ - Kinh doanh | 50 bài mới
+2026-03-28 10:28:16,567 | INFO | [START] Tuổi Trẻ - Sức khỏe
+2026-03-28 10:28:16,580 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:28:16,701 | INFO | [NEW] Tuổi Trẻ - Giải trí | Project Hail Mary châm ngòi làn sóng tranh luận dữ dội trên mạng
+2026-03-28 10:28:16,701 | INFO | [NEW] Tuổi Trẻ - Giải trí | Tác giả ‘Gánh mẹ’ ra ca khúc mới, lần đầu công bố 6 câu thơ từng cất đi
+2026-03-28 10:28:16,701 | INFO | [NEW] Tuổi Trẻ - Giải trí | Mỹ Tâm ra MV Độc ăn mừng phim Tài đạt 111 tỉ đồng, cảm ơn 1,5 triệu khán giả
+2026-03-28 10:28:16,701 | INFO | [NEW] Tuổi Trẻ - Giải trí | Sitcom Mỹ là cỗ máy in tiền, sitcom Việt chết yểu khi hết tiền tài trợ
+2026-03-28 10:28:16,701 | INFO | [NEW] Tuổi Trẻ - Giải trí | 'Táo kinh tế' Quang Thắng: 'Táo quân trở lại tháng 3 vì lỡ hẹn với khán giả dịp 
+2026-03-28 10:28:16,701 | INFO | [NEW] Tuổi Trẻ - Giải trí | Khi Phùng Khánh Linh, Wren Evans, Hoàng Dũng kể 1.001 chuyện riêng tư của mình c
+2026-03-28 10:28:16,701 | INFO | [NEW] Tuổi Trẻ - Giải trí | Trang Pháp xác nhận tham gia 'Tỷ tỷ đạp gió rẽ sóng' mùa 7 của Trung Quốc
+2026-03-28 10:28:16,701 | INFO | [NEW] Tuổi Trẻ - Giải trí | Phim trường Harry Potter siết chặt an ninh vì 'giáo sư Snape' bị dọa giết
+2026-03-28 10:28:16,701 | INFO | [NEW] Tuổi Trẻ - Giải trí | Taylor Swift và hôn phu Travis Kelce tình tứ tại iHeartRadio Music Awards 2026
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | 'Hóa ra…' - cánh cửa mở vào vũ trụ âm nhạc mới của Grey D
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Fan chia rẽ vì Harry Potter của HBO: Người khóc 3 lần, kẻ chê nhạt nhòa
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Miss World kỷ niệm 75 năm tại Việt Nam, đương kim Hoa hậu Thế giới nhắc Ý Nhi
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | 5 viên kim cương tai tiếng nhất thế giới: Lời nguyền, cái chết và những bí ẩn cò
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Không tổ chức Hoa hậu Hoàn vũ 2026, Thảo Nhi Lê hay Cẩm Ly sẽ thi Miss Cosmo?
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Nhạc sĩ Nguyễn Văn Chung buồn vì không còn mẹ để khoe khi nhận giải thưởng
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Sự cố rơi răng giả ở Miss Grand Thailand: Nhiều khán giả kêu gọi tôn trọng thí s
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Miss Grand International cảnh báo bị mạo danh
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Justin Bieber đánh nhau với Usher tại tiệc hậu Oscar?
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Studio 3 lên sóng VTV3: Khách mời theo tiêu chí 'đẹp - độc - đỉnh'
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Hơn 10 phút vỗ tay dành cho những nghệ sĩ ballet xuất sắc của Nga và Kẹp hạt dẻ 
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Châu Bùi xuất hiện tại Times Square
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Cháu ruột bịa chuyện Lưu Hiểu Khánh chết trong bể bơi Hoành Điếm
+2026-03-28 10:28:16,702 | INFO | [NEW] Tuổi Trẻ - Giải trí | Nhạc sĩ Nguyễn Văn Chung và ca sĩ Nguyễn Duyên Quỳnh hát mừng ngày 26-3
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | Doraemon Movie 45 oanh tạc phòng vé Nhật, tiến sát doanh thu 2,5 tỉ yen
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | Series Harry Potter tung trailer: Tạo hình giáo sư Snape gây tranh cãi gay gắt
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | Timothée Chalamet: 'Chàng thơ' hàng đầu của giới trang sức kim cương
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | 2 cặp diễn viên là vợ chồng ngoài đời lên phim làm vợ chồng tiếp, diễn như không
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | Việt Nam đăng cai tổ chức Hoa hậu Thế giới Miss World lần thứ 73 năm 2026
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | Tranh cãi vụ bắt cóc 'quá dễ dàng' trong phim Không giới hạn
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | ‘Hồ ly không tuổi’ Kim Bum sẽ sang Việt Nam tổ chức fan meeting vào tháng 6
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | MSB viết tiếp chương mới cho hành trình 35 năm
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | Ác nữ Cha Joo Young hóa 'phản diện mạnh nhất lịch sử' trong Climax
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | Spider-Man: Brand New Day là phim đầu tiên có trailer đạt 1 tỉ lượt xem
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | Khi các nghệ sĩ gạo cội, diva, divo 'chơi' cùng gen Z
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | 'Ai đưa em về' gây sốt toàn cầu
+2026-03-28 10:28:16,703 | INFO | [NEW] Tuổi Trẻ - Giải trí | Project Hail Mary của Ryan Gosling có màn ra mắt phòng vé lớn nhất năm 2026
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Di sản thời trang của con dâu Tổng thống Kennedy 'hồi sinh' trên sàn diễn
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Loạt chương trình mới đổ bộ VTV2, có chuyện nhà thời nay, hỏi bác sĩ trực tiếp t
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Châu Kiệt Luân trở lại chi 100 triệu Đài tệ cho MV mới
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Kiki's delivery service, kiệt tác điện ảnh của Studio Ghibli trở lại rạp Việt
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | 12 mùa One Piece live-action trên Netflix: Xem đến khi già
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Lan Phương, Hồng Diễm và những diễn viên 'chết vai'
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Trương Lăng Hách thành 'tướng quân kem nền' vì trang điểm quá lố trong Trục Ngọc
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Hiện tượng phòng vé Hàn 'Dưới bóng điện hạ' đổ bộ rạp Việt
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Phim về cầu thủ Xuân Son sắp chiếu trên VTV
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Trailer Moana live-action ra mắt: Disney bị chỉ trích remake quá sớm vì tiền
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | BTS không cứu được HYBE?
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Đạo diễn K-pop Demon Hunters ký hợp đồng 'khủng' với Netflix
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | Đấu trường nam vương quốc tế 2026 khởi động: Cuộc thi nào mở màn?
+2026-03-28 10:28:16,704 | INFO | [NEW] Tuổi Trẻ - Giải trí | 7 xu hướng thời trang mùa xuân phủ sóng sàn diễn 2026
+2026-03-28 10:28:16,705 | INFO | [DONE] Tuổi Trẻ - Giải trí | 50 bài mới
+2026-03-28 10:28:16,731 | INFO | [START] Tuổi Trẻ - Giáo dục
+2026-03-28 10:28:16,737 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:28:16,799 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Vinmec đại thắng tại Healthcare Asia Awards 2026, ghi dấu với mô hình chăm sóc g
+2026-03-28 10:28:16,799 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Tin tức sáng 28-3: TP.HCM phấn đấu vào top 50 đô thị thông minh thế giới 
+2026-03-28 10:28:16,799 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Thụ thai ngoài không gian có khả thi? Kết quả nghiên cứu mới gây bất ngờ
+2026-03-28 10:28:16,799 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 4 người tại Phòng khám phụ sản Helia giả bác sĩ 'vẽ' bệnh, chiếm đoạt hàng chục 
+2026-03-28 10:28:16,799 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Lại có nhiều người ngộ độc do ăn cá nóc ở Cần Thơ
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đề cử: Dấu ấn lãnh đạo mở ra chặng đường phát triển mới cho Bệnh viện Hùng Vương
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đang chạy thì đau sốc hông - sườn: Có nguy hiểm không?
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Chi phí cấy ghép implant nha khoa nước ngoài 5.000 USD, Việt Nam chỉ hơn 1.000 U
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Hơn 70% ca tay chân miệng ở phía Nam, họp bàn phương án kiểm soát bệnh
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Phát hiện nhiều ca mắc viêm não mô cầu: Bộ Y tế đề nghị đảm bảo cách ly, điều tr
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Chế độ ăn nhiều thịt giúp bảo vệ trí não ở nhóm người có nguy cơ di truyền Alzhe
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Cứu được bệnh nhân sau 3 lần ngưng tim
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 3 tháng gần 25.000 ca mắc tay chân miệng, 4 ca tử vong: Bộ Y tế chỉ đạo khẩn
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Bệnh tay chân miệng tăng, vi rút độc lực cao tái xuất: Phòng bệnh thế nào?
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Người cao tuổi sống chung với 4-5 bệnh lý, cần mô hình chăm sóc không chỉ là ‘ch
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Xương cá xuyên qua đường mật, gây đau bụng vàng da kéo dài
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | TP.HCM ghi nhận một sinh viên mắc viêm não mô cầu, theo dõi người tiếp xúc gần
+2026-03-28 10:28:16,800 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Bên trong bệnh viện gần 1.500 tỉ đồng hiện đại bậc nhất Việt Nam có gì đặc biệt?
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đề cử: BS Đặng Thị Kim Huyên lan tỏa tri thức y khoa đi cùng ba mẹ trên hành trì
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Bệnh viện Hùng Vương đưa Trung tâm sàn chậu đầu tiên Việt Nam đi vào hoạt động
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 120 nhà khoa học quốc tế đến Gia Lai trao đổi nghiên cứu về cây dược liệu
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Nam giới vạm vỡ, mạnh 'chuyện ấy' vẫn khó có con, vì sao?
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Mong sớm được khám sức khỏe miễn phí trong năm 2026
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Thấy đau ngực nhẹ người đàn ông tự đi vào viện, rồi đột ngột ngừng tim
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Nhân bản vô tính không thể kéo dài vô hạn, dừng lại ở thế hệ 58
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Dịch vụ... ở cữ
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Bệnh tay chân miệng tăng cấp, 3 ca tử vong
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Mổ khối u xơ tử cung to như bụng bầu song thai những tuần cuối
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 7 người giả danh bác sĩ, tiêm nước muối tăng kích thước dương vật cho khách
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | TP.HCM mở 60 điểm tầm soát bệnh lý chuyên khoa miễn phí, có cả ung thư
+2026-03-28 10:28:16,801 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Dùng caffeine ban đêm tưởng tỉnh táo, ai ngờ dễ 'bốc đồng' hơn?
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Ca tay chân miệng TP.HCM tăng, diễn biến phức tạp, ghi nhận chủng vi rút EV71
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đề cử: Vinmec ghép gan thành công cho bệnh nhi 8 tháng tuổi từ người hiến chết n
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Thực hư vụ 'y tá Bệnh viện Nhi đồng 1' bán thuốc dự phòng HIV giả mạo, chưa được
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 40 năm gắn bó với trung tâm bảo trợ TP.HCM: 'Cuộc sống tôi đã bớt khó khăn hơn'
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Phát hiện mới: Một thực phẩm quen thuộc giúp loại bỏ vi nhựa khỏi cơ thể
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Cứu sống bệnh nhi bị tan máu bẩm sinh nhờ ghép tế bào gốc từ chị ruột
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Những món ăn giàu vitamin B6 giúp cải thiện tâm trạng, hỗ trợ trao đổi chất
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Chỉ số đường huyết cao là phải kiêng tinh bột, hoa quả ngọt?
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đừng để con 'giật mình' mới hết hồn đi cấp cứu!
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Hiểm họa từ việc nặn mụn: Da mặt bị nhiễm trùng, sẹo rỗ
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Tin tức sáng 25-3: Giá đất nền, nhà riêng đảo chiều giảm; Đề xuất bổ sung thẩm q
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Thu hồi toàn quốc một loại kem dưỡng da
+2026-03-28 10:28:16,802 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Trung Quốc: Phát hiện nhiều thương lái dùng hóa chất cho cá 'ngủ' khi vận chuyển
+2026-03-28 10:28:16,803 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Nhân viên công tác xã hội: Đồng hành cùng người bệnh bằng những ‘liều thuốc’ khô
+2026-03-28 10:28:16,803 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | TP.HCM: Ca mắc bệnh tay chân miệng tăng, một tuần có 2 ca tử vong
+2026-03-28 10:28:16,803 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đưa dịch vụ y tế đến làng bản, giúp sản phụ ‘mẹ tròn con vuông’
+2026-03-28 10:28:16,803 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Hơn 55.000 lượt khám chữa bệnh cho người yếu thế tại các trung tâm bảo trợ
+2026-03-28 10:28:16,803 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Vitamin C có thực sự giúp ngừa cảm lạnh?
+2026-03-28 10:28:16,803 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đề cử: ThS.BS Đoàn Nhật Trung, bác sĩ gia đình và câu chuyện chăm sóc toàn diện
+2026-03-28 10:28:16,803 | INFO | [DONE] Tuổi Trẻ - Sức khỏe | 50 bài mới
+2026-03-28 10:28:16,905 | INFO | [START] Thanh Niên - Thời sự
+2026-03-28 10:28:16,912 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:28:16,946 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sáng nay tư vấn tuyển sinh hướng nghiệp tại Cà Mau
+2026-03-28 10:28:16,946 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Trường đại học Kiến trúc TP.HCM giảm phương thức xét tuyển
+2026-03-28 10:28:16,946 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Lần đầu tiên có hội thi môn giáo dục thể chất cấp toàn quốc
+2026-03-28 10:28:16,946 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Các trường THPT chuyên Hà Nội công bố lịch thi lớp 10 năm học 2026-2027
+2026-03-28 10:28:16,946 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Ông Nguyễn Văn Phúc thôi giữ chức Thứ trưởng Bộ Giáo dục và Đào tạo
+2026-03-28 10:28:16,946 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Trường đại học Y khoa Phạm Ngọc Thạch tăng học phí cao nhất gần 47%, các trường 
+2026-03-28 10:28:16,947 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Di dời đại học ra ngoại thành - Kỳ 1: Chật vật xoay xở nội thành
+2026-03-28 10:28:16,947 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Khi ngọn lửa được thắp lên giữa lòng 'ngôi sao' tuổi trẻ
+2026-03-28 10:28:16,947 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên Văn Lang học 'viết sáng tạo' cùng nhà văn Nguyễn Đinh Khoa
+2026-03-28 10:28:16,947 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học đại học từ xa cho người bận rộn trong kỷ nguyên số
+2026-03-28 10:28:16,947 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Xếp hạng đại học QS 2026: Lộ diện nhiều gương mặt mới của Việt Nam
+2026-03-28 10:28:16,947 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Hơn 15.000 thí sinh dự đợt 1 kỳ thi năng lực chuyên biệt Trường ĐH Sư phạm TP.HC
+2026-03-28 10:28:16,947 | INFO | [NEW] Tuổi Trẻ - Giáo dục | TP.HCM dự kiến chuyển trụ sở UBND quận 12, Tân Phú cũ thành trường học
+2026-03-28 10:28:16,947 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Giám đốc ĐH Bách khoa Hà Nội khen thưởng nam SV đập mái tôn cứu người trong đám 
+2026-03-28 10:28:16,947 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Đề thi HS giỏi văn tỉnh Đắk Lắk 'sai chính tả' lan truyền trên mạng xã hội là gi
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 200 thí sinh thi chung kết ảnh Tuổi Xanh tại cảng cá Bình Châu
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nhu cầu nhân lực ngành truyền thông, PR ra sao?
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Báo Tuổi Trẻ tổ chức 3 Ngày hội 'Tự tin vào lớp 10' năm 2026
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Vụ 'tố' doanh nghiệp 'ép tăng ca' khi thực tập: Nhà trường, học sinh nói gì?
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Hà Nội: Hướng dẫn tuyển sinh đầu cấp theo bản đồ số
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Tuyển sinh vào lớp 10 THPT tại Thanh Hóa diễn ra ngày 5 và 6-6
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | TP.HCM chính thức chốt phương án tuyển sinh lớp 1, 6; Lớp 10 được đăng ký tối đa
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Hà Nội công bố lịch thi chi tiết vào lớp 10 năm học 2026-2027
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | TP.HCM 'chốt' ngày thi lớp 10 là 1 và 2-6-2026
+2026-03-28 10:28:16,948 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nam sinh đạt giải nhất học sinh giỏi tiếng Anh ở TP.HCM và bí quyết tự học để đạ
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Dạy thêm, học thêm: Siết vẫn 'nóng' vì gốc rễ là thi cử và bằng cấp
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Thi học sinh giỏi lớp 9 ở TP.HCM: 67 học sinh đoạt giải nhất
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 1 trường đại học cam kết hoàn 100% học phí nếu sinh viên không đạt điều kiện về 
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học sinh thiết kế xe lăn có thể leo cầu thang
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Huế: 'Thông tin cô giáo dùng thước gỗ đánh gãy tay học sinh là không đúng sự thậ
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học tại báo Tuổi Trẻ, sinh viên Văn Lang tổ chức tọa đàm 'thực chiến' cùng giám 
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Bị cáo buộc lạm thu hơn 1 tỉ, cựu Hiệu trưởng khóc khai 'dạy thêm vì học sinh, k
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Chi nửa tỉ đồng/người đãi ngộ, Đại học Kinh tế TP.HCM đẩy mạnh hút nhân tài
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Lần đầu tiên có quy định với nhà giáo làm việc toàn thời gian sau khi nghỉ hưu
+2026-03-28 10:28:16,949 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Trường phổ thông Năng khiếu công bố đề minh họa thi lớp 10
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Từ sự tin tưởng của phụ huynh đến thành công của học sinh
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên nhiều trường được nghỉ lễ 30-4 tới 9 ngày
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nam sinh bỏ kinh tế, trúng tuyển tiến sĩ nhân học tại UC Berkeley
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Phụ huynh bức xúc với phí cấp chứng nhận học bơi, trường nói gì?
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Thủ khoa phá mọi kỷ lục thi đánh giá tư duy: Tự học và luyện đề trên mạng
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên làm khẩu trang đi mưa chống mờ kính
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Những người trẻ chọn nghề 'treo mình' lên trời
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên phản ánh đi thực tập bị ép tăng ca, nhà trường lên tiếng
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Quyền Bộ trưởng Hoàng Minh Sơn trả lời cử tri về việc xác nhận học bạ thay cấp b
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nữ sinh lớp 8 ở Đồng Nai bị đánh hội đồng, công an vào cuộc
+2026-03-28 10:28:16,950 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Cựu hiệu trưởng ở Hà Nội ra tòa vì lạm thu tiền dạy thêm từ 13 năm trước
+2026-03-28 10:28:16,951 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Thủ khoa thi đánh giá tư duy đạt điểm xô đổ mọi kỷ lục
+2026-03-28 10:28:16,951 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học sinh rơi nước mắt tại tượng đài Giọt nước trong tiết học liên môn
+2026-03-28 10:28:16,951 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 200 học sinh vào chung kết hội thi ảnh Tuổi Xanh 2026
+2026-03-28 10:28:16,951 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 'Đừng xem IELTS là mục tiêu ngắn hạn chỉ phục vụ cho tuyển sinh'
+2026-03-28 10:28:16,951 | INFO | [DONE] Tuổi Trẻ - Giáo dục | 50 bài mới
+2026-03-28 10:28:17,003 | INFO | [START] Thanh Niên - Thế giới
+2026-03-28 10:28:17,010 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:28:17,144 | INFO | [DONE] Thanh Niên - Thời sự | 0 bài mới
+2026-03-28 10:28:17,151 | INFO | [START] Thanh Niên - Giải trí
+2026-03-28 10:28:17,165 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:28:17,261 | INFO | [DONE] Thanh Niên - Thế giới | 0 bài mới
+2026-03-28 10:28:17,345 | INFO | [START] Thanh Niên - Giáo dục
+2026-03-28 10:28:17,374 | WARNING | [HTTP 502] https://thanhnien.vn/rss/giai-tri.rss
+2026-03-28 10:28:17,375 | ERROR | [FETCH FAIL] https://thanhnien.vn/rss/giai-tri.rss
+2026-03-28 10:28:17,376 | INFO | [START] Thanh Niên - Công nghệ
+2026-03-28 10:28:17,462 | INFO | [START] Tiền Phong - Thời sự
+2026-03-28 10:28:17,667 | INFO | [DONE] Thanh Niên - Giáo dục | 0 bài mới
+2026-03-28 10:28:17,712 | INFO | [DONE] Tiền Phong - Thời sự | 0 bài mới
+2026-03-28 10:28:17,844 | INFO | [DONE] Thanh Niên - Công nghệ | 0 bài mới
+2026-03-28 10:28:17,867 | INFO | [START] Tiền Phong - Pháp luật
+2026-03-28 10:28:17,912 | INFO | [START] Tiền Phong - Kinh tế
+2026-03-28 10:28:18,044 | INFO | [START] Tiền Phong - Giáo dục
+2026-03-28 10:28:18,178 | INFO | [DONE] Tiền Phong - Kinh tế | 0 bài mới
+2026-03-28 10:28:18,220 | INFO | [DONE] Tiền Phong - Pháp luật | 0 bài mới
+2026-03-28 10:28:18,394 | INFO | [START] Tiền Phong - Giải trí
+2026-03-28 10:28:18,395 | INFO | [DONE] Tiền Phong - Giáo dục | 0 bài mới
+2026-03-28 10:28:18,684 | INFO | [DONE] Tiền Phong - Giải trí | 0 bài mới
+2026-03-28 10:28:18,885 | INFO | === DONE | 301 bài | 11.15s ===
+2026-03-28 10:33:18,977 | INFO | === START CRAWL 36 RSS ===
+2026-03-28 10:33:18,979 | INFO | [START] VnExpress - Thời sự
+2026-03-28 10:33:18,979 | INFO | [START] VnExpress - Kinh doanh
+2026-03-28 10:33:18,982 | INFO | [START] VnExpress - Thế giới
+2026-03-28 10:33:19,245 | INFO | [DONE] VnExpress - Kinh doanh | 0 bài mới
+2026-03-28 10:33:19,301 | INFO | [DONE] VnExpress - Thời sự | 0 bài mới
+2026-03-28 10:33:19,302 | INFO | [DONE] VnExpress - Thế giới | 0 bài mới
+2026-03-28 10:33:19,446 | INFO | [START] VnExpress - Giải trí
+2026-03-28 10:33:19,503 | INFO | [START] VnExpress - Sức khỏe
+2026-03-28 10:33:19,504 | INFO | [START] VnExpress - Giáo dục
+2026-03-28 10:33:19,664 | INFO | [DONE] VnExpress - Giáo dục | 0 bài mới
+2026-03-28 10:33:19,691 | INFO | [DONE] VnExpress - Giải trí | 0 bài mới
+2026-03-28 10:33:19,717 | INFO | [DONE] VnExpress - Sức khỏe | 0 bài mới
+2026-03-28 10:33:19,865 | INFO | [START] VnExpress - Công nghệ
+2026-03-28 10:33:19,891 | INFO | [START] VnExpress - Thể thao
+2026-03-28 10:33:19,918 | INFO | [START] Vietnamnet - Thời sự
+2026-03-28 10:33:20,136 | INFO | [DONE] VnExpress - Thể thao | 0 bài mới
+2026-03-28 10:33:20,338 | INFO | [START] Vietnamnet - Thế giới
+2026-03-28 10:33:20,441 | INFO | [DONE] VnExpress - Công nghệ | 0 bài mới
+2026-03-28 10:33:20,645 | INFO | [START] Vietnamnet - Kinh doanh
+2026-03-28 10:33:21,107 | INFO | [DONE] Vietnamnet - Thời sự | 0 bài mới
+2026-03-28 10:33:21,311 | INFO | [START] Vietnamnet - Công nghệ
+2026-03-28 10:33:21,656 | INFO | [DONE] Vietnamnet - Thế giới | 0 bài mới
+2026-03-28 10:33:21,858 | INFO | [START] Vietnamnet - Đời sống
+2026-03-28 10:33:22,168 | INFO | [DONE] Vietnamnet - Công nghệ | 0 bài mới
+2026-03-28 10:33:22,320 | INFO | [DONE] Vietnamnet - Kinh doanh | 0 bài mới
+2026-03-28 10:33:22,400 | INFO | [START] Vietnamnet - Giải trí
+2026-03-28 10:33:22,522 | INFO | [START] Vietnamnet - Giáo dục
+2026-03-28 10:33:23,255 | INFO | [NEW] Vietnamnet - Đời sống | Bí ẩn thị trấn ‘cấm cái chết’: Người hấp hối phải rời đi cách 2.000km
+2026-03-28 10:33:23,266 | INFO | [DONE] Vietnamnet - Đời sống | 1 bài mới
+2026-03-28 10:33:23,468 | INFO | [START] Vietnamnet - Thể thao
+2026-03-28 10:33:24,673 | INFO | [DONE] Vietnamnet - Giải trí | 0 bài mới
+2026-03-28 10:33:24,896 | INFO | [START] Người Đưa Tin - Thời sự
+2026-03-28 10:33:25,133 | INFO | [DONE] Vietnamnet - Giáo dục | 0 bài mới
+2026-03-28 10:33:25,335 | INFO | [START] Người Đưa Tin - Pháp luật
+2026-03-28 10:33:25,884 | INFO | [DONE] Vietnamnet - Thể thao | 0 bài mới
+2026-03-28 10:33:25,924 | WARNING | [HTTP 404] https://nguoiduatin.vn/rss/thoi-su.rss
+2026-03-28 10:33:25,926 | ERROR | [FETCH FAIL] https://nguoiduatin.vn/rss/thoi-su.rss
+2026-03-28 10:33:25,926 | INFO | [START] Người Đưa Tin - Kinh doanh
+2026-03-28 10:33:26,091 | INFO | [START] Người Đưa Tin - Giải trí
+2026-03-28 10:33:26,092 | INFO | [DONE] Người Đưa Tin - Pháp luật | 0 bài mới
+2026-03-28 10:33:26,293 | INFO | [START] Tuổi Trẻ - Thời sự
+2026-03-28 10:33:26,404 | INFO | [DONE] Tuổi Trẻ - Thời sự | 0 bài mới
+2026-03-28 10:33:26,505 | WARNING | [HTTP 404] https://nguoiduatin.vn/rss/kinh-doanh.rss
+2026-03-28 10:33:26,507 | ERROR | [FETCH FAIL] https://nguoiduatin.vn/rss/kinh-doanh.rss
+2026-03-28 10:33:26,507 | INFO | [START] Tuổi Trẻ - Thế giới
+2026-03-28 10:33:26,610 | INFO | [START] Tuổi Trẻ - Kinh doanh
+2026-03-28 10:33:26,619 | INFO | [DONE] Người Đưa Tin - Giải trí | 0 bài mới
+2026-03-28 10:33:26,676 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tỉ phú Elon Musk bất ngờ tham gia điện đàm Trump - Modi về cuộc chiến ở Iran
+2026-03-28 10:33:26,676 | INFO | [NEW] Tuổi Trẻ - Thế giới | Châu Á tung loạt giải pháp 'thắt lưng buộc bụng' năng lượng
+2026-03-28 10:33:26,676 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nepal bắt cựu Thủ tướng KP Sharma Oli sau biểu tình chết người
+2026-03-28 10:33:26,676 | INFO | [NEW] Tuổi Trẻ - Thế giới | Từ tối hậu thư sang gia hạn thư: Đòn cân não của ông Trump với Iran
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Mexico tìm kiếm quy mô lớn hai tàu viện trợ mất tích trên đường tới Cuba
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Trump tuyên bố xem lại quan hệ với NATO
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chiến sự Trung Đông 28-3: Ông Trump đùa Hormuz là 'eo biển Trump'; Israel đánh c
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tin tức thế giới 28-3: Mỹ muốn sớm đàm phán với Iran, dự kiến kết thúc chiến sự 
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Báo Washington Post: Mỹ đã nã 850 tên lửa Tomahawk vào Iran, mỗi quả 3,6 triệu U
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran giải thích vì sao tân Lãnh tụ tối cao chưa xuất hiện công khai
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chủ tịch Cuba Miguel Diaz-Canel lên tiếng vụ 2 tàu viện trợ mất tích trên đường 
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nhật Bản 'rất tiếc' vì vụ cầm dao đột nhập đại sứ quán, Trung Quốc tuyên bố 'còn
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Vệ binh Cách mạng Hồi giáo Iran tuyên bố đóng cửa eo biển Hormuz, tàu thuyền qua
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Biến đổi khí hậu khiến Trái đất quay chậm lại
+2026-03-28 10:33:26,677 | INFO | [NEW] Tuổi Trẻ - Thế giới | Các nước vùng Vịnh 'thận trọng' theo sát đàm phán Mỹ - Iran
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nga bác tin ông Putin yêu cầu tài phiệt đóng góp tài chính cho chiến sự
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nhật Bản yêu cầu chuyển sang chuẩn giá dầu Brent để kiềm chế giá xăng tăng
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran dọa tấn công khách sạn chứa lính Mỹ, Israel không kích dồn dập Tehran
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Myanmar báo hiệu thay lãnh đạo quân đội trước thềm bầu tổng thống
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tổng thống Belarus tặng súng trường cho ông Kim Jong Un
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Thủ tướng rapper 35 tuổi của Nepal tuyên thệ nhậm chức
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Campuchia tạm ngưng xử phạt vi phạm giao thông đường bộ
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Hàng không Mỹ hỗn loạn, ông Trump ra lệnh trả lương cho nhân viên an ninh sân ba
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Các loại vũ khí của Iran tại eo biển Hormuz khiến Mỹ và đồng minh e dè
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Eo biển Hormuz: Tàu Thái Lan mắc cạn sau 2 tuần bị tấn công, tàu Malaysia được p
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Nhật Bản cam kết đào tạo một nửa số nghiên cứu sinh tiến sĩ Việt Nam trong ngành
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Iran huy động hơn 1 triệu binh sĩ, lính tình nguyện đối phó nguy cơ Mỹ tấn công 
+2026-03-28 10:33:26,678 | INFO | [NEW] Tuổi Trẻ - Thế giới | Pháp họp trực tuyến với 35 quốc gia tìm cách khơi thông eo biển Hormuz
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Maduro liên tục ghi chép nhưng không phát biểu khi hầu tòa tại New York
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Mexico nói 2 tàu viện trợ mất liên lạc khi trên đường tới Cuba
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Lần đầu Việt Nam có sĩ quan đảm nhiệm vị trí tác chiến quân sự hỗn hợp tại UNISF
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Rộ tin Mỹ dự tính điều thêm 10.000 binh sĩ tới Trung Đông, tăng sức ép lên Iran
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Robot hình người Trung Quốc bứt tốc: Cuộc đua AI chạm ‘ranh giới nguy hiểm’
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Báo Mỹ: Iran quan tâm đàm phán nhưng chưa từng yêu cầu Mỹ dừng tấn công hạ tầng 
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chữ ký ông Trump sắp xuất hiện trên tiền giấy Mỹ, phá vỡ truyền thống 165 năm
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Đàm phán Mỹ - Iran: Lằn ranh đỏ chồng lằn ranh đỏ
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Liên hợp quốc sửa đổi kế hoạch để viện trợ nhiều hơn cho Cuba
+2026-03-28 10:33:26,679 | INFO | [NEW] Tuổi Trẻ - Thế giới | Chiến sự Trung Đông sáng 27-3: Israel lo thiếu binh sĩ; Mỹ muốn đồng minh biết ơ
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tin tức thế giới 27-3: Mỹ nói đàm phán đang 'rất tốt', dừng tấn công cơ sở năng 
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Trump nói kiểm soát dầu của Iran là 'một lựa chọn'
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Quan chức Iran tiết lộ nội dung đề xuất của Mỹ, ông Trump giải thích 'món quà' c
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Giá dầu tăng 5%, ông Putin cảnh báo hậu quả xung đột Trung Đông như đại dịch COV
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tổng thống Putin khẳng định vui mừng chào đón Tổng Bí thư Tô Lâm sang thăm Nga
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Ông Trump nói Iran 'van xin' thỏa thuận
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Báo Mỹ: Lầu Năm Góc cân nhắc chuyển nguồn cung vũ khí cho Ukraine để 'nuôi' cuộc
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Tổng Bí thư Tô Lâm: Đưa Việt Nam thành trung tâm của đổi mới sáng tạo và chuyển 
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Mạnh tay với tình trạng lấn chiếm đất đai, xây dựng trái phép ở Mũi Né
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Israel tuyên bố đã tiêu diệt chỉ huy Hải quân Iran thực hiện phong tỏa eo biển H
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Hàn Quốc sắp triển khai ngân sách 'thời chiến' 17 tỉ USD
+2026-03-28 10:33:26,680 | INFO | [NEW] Tuổi Trẻ - Thế giới | Rộ tin Nga gửi drone cho Iran, Điện Kremlin lên tiếng
+2026-03-28 10:33:26,680 | INFO | [DONE] Tuổi Trẻ - Thế giới | 50 bài mới
+2026-03-28 10:33:26,825 | INFO | [START] Tuổi Trẻ - Giải trí
+2026-03-28 10:33:26,841 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Triển khai sớm xăng sinh học E10RON95: Giảm áp lực nguồn cung và hạ nhiệt giá xă
+2026-03-28 10:33:26,842 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đơn hàng dồi dào, 3/4 doanh nghiệp ngành xây dựng tăng cả doanh thu và lợi nhuận
+2026-03-28 10:33:26,842 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Phó thủ tướng thường trực kỳ vọng Mỹ là nhà đầu tư tiên phong, đại sứ cho các tr
+2026-03-28 10:33:26,842 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đà Nẵng tăng tốc Khu thương mại tự do 1.881ha, tung loạt chính sách hút nhà đầu 
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hoàn Mỹ Sài Gòn triển khai đón bệnh cấp cứu chi phí 0 đồng
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Trung tâm Tài chính quốc tế TP.HCM xếp thứ 3 ASEAN, vào nhóm tăng tầm ảnh hưởng
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | 28 triệu/tháng vẫn có thể chưa phải nộp thuế thu nhập cá nhân
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Nhu cầu điện năng của Việt Nam được dự báo tiếp tục tăng trưởng ở mức cao
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | 'Ông lớn' công nghiệp của TP.HCM nộp ngân sách gần 2.760 tỉ đồng/năm
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | TP.HCM: Thu hút hơn 2,9 tỉ USD vốn FDI, doanh nghiệp mới tăng mạnh
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Giảm 10% giá dịch vụ hoa tiêu hàng hải cho tàu biển Việt Nam
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Apple chi thưởng 'khủng' giữ chân nhóm làm iPhone
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thị trường dạy tiếng Anh của Việt Nam tăng trưởng hơn 10% mỗi năm
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đề nghị Iran hỗ trợ tàu Việt Nam đi qua eo biển Hormuz
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Ông Trịnh Văn Quyết có phải là Chủ tịch Hội đồng quản trị FLC?
+2026-03-28 10:33:26,843 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Biến động Trung Đông khiến dòng vốn bất động sản dịch chuyển về Việt Nam, cần kh
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thứ trưởng Bộ Công Thương: Nếu một chỉ tiêu kinh tế của TP.HCM không đạt, cả nướ
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | VN-Index bất ngờ tăng mạnh cuối phiên
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Từ 1-4, dừng khai thác đường bay Hải Phòng - Cần Thơ
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Nhà máy thủy điện lớn nhất miền Nam giải bài toán nhiên liệu, vật liệu thi công
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thanh long, chanh leo, sầu riêng xuất khẩu sang EU đang bị kiểm soát thế nào?
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Nêu câu hỏi tại sao EVN phải đầu tư nhiều thế, chủ tịch nói nếu không đầu tư 5 n
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chủ tịch FLC Trịnh Văn Quyết: Du lịch và hàng không phải quấn quýt như đôi tình 
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Bí thư Đà Nẵng yêu cầu giải bài toán đẩy nhanh tiến độ các dự án trọng điểm
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Tàu biển quốc tế đưa 180 du khách cập cảng Quy Nhơn
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hệ sinh thái tiền mã hóa ONUS của Vương Lê Vĩnh Nhân đã huy động hàng tỉ USD từ 
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thủ tướng họp thúc đẩy tăng trưởng hai con số, tri ân doanh nghiệp
+2026-03-28 10:33:26,844 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Phó chủ tịch Đồng Nai Nguyễn Kim Long: Đồng Nai xứng tầm là thành phố trực thuộc
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Luật hóa nhiều ưu đãi phát triển nhà ở xã hội, nới điều kiện đăng ký mua nhà
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Không chạy theo sản lượng, tránh nguy cơ 'được mùa, mất giá' nông sản
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | GSM miễn phí thuê, đổi pin 3 năm cho tài xế Xanh SM Bike
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chứng khoán 27-3: Các chuyên gia nhận định về kịch bản chiến sự Iran sắp tới
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đọc nhanh 27-3: Giá dầu vọt lên, chứng khoán Mỹ 'rơi' hơn 500 điểm, dự báo VN-In
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Từ 0h sáng nay, không thu nhiều loại thuế xăng dầu
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Chính phủ quyết định giảm một loạt thuế với xăng dầu, giá xăng giảm kỷ lục giữa 
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Tin tức sáng 27-3: Đề xuất hỗ trợ tối đa 50 triệu đồng/khu dân cư lắp thiết bị l
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Góc khuất cỗ máy ăn cắp bản quyền - Kỳ cuối: Phải chặt 'vòi bạch tuộc' ăn cắp bả
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Bộ Công Thương công bố mức giảm giá xăng mạnh nhất trước nay, lên tới hơn 5.600 
+2026-03-28 10:33:26,845 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Khởi công nhà máy điện khí LNG Hiệp Phước quy mô gần 19.000 tỉ đồng
+2026-03-28 10:33:26,846 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Giá dầu tăng 5%, ông Putin cảnh báo hậu quả xung đột Trung Đông như đại dịch COV
+2026-03-28 10:33:26,846 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hai ‘ông lớn’ dầu khí cài số lùi lợi nhuận năm 2026, vì sao không gây bất ngờ?
+2026-03-28 10:33:26,846 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Thứ trưởng Bộ Công Thương: Nỗ lực triển khai ngay xăng sinh học trong tháng 4
+2026-03-28 10:33:26,846 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Tài xế Xanh SM Bike được miễn phí thuê, đổi pin 3 năm
+2026-03-28 10:33:26,846 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hội đồng quản trị Phốt pho Apatit Việt Nam 'không thể hoạt động' vì lãnh đạo bị 
+2026-03-28 10:33:26,846 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Khai mạc Lễ hội ẩm thực, món ngon, 'hé lộ' top 10 món ngon vùng miền bản sắc
+2026-03-28 10:33:26,846 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Hộ kinh doanh có bắt buộc phải kê khai hàng tồn?
+2026-03-28 10:33:26,846 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Háo hức xem trình diễn xẻ cá ngừ 50kg, trải nghiệm ẩm thực 5 sao của ba miền
+2026-03-28 10:33:26,847 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Các hãng hàng không Việt Nam dừng khai thác, giảm tần suất nhiều đường bay
+2026-03-28 10:33:26,847 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đề xuất cho các hãng hàng không Việt Nam phụ thu nhiên liệu
+2026-03-28 10:33:26,847 | INFO | [NEW] Tuổi Trẻ - Kinh doanh | Đề nghị giảm thuế, phí nhiên liệu, ổn định lãi suất trước cú sốc địa chính trị t
+2026-03-28 10:33:26,847 | INFO | [DONE] Tuổi Trẻ - Kinh doanh | 50 bài mới
+2026-03-28 10:33:26,881 | INFO | [START] Tuổi Trẻ - Sức khỏe
+2026-03-28 10:33:26,898 | INFO | [DB INSERT] 51 rows
+2026-03-28 10:33:27,014 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Vinmec đại thắng tại Healthcare Asia Awards 2026, ghi dấu với mô hình chăm sóc g
+2026-03-28 10:33:27,014 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Tin tức sáng 28-3: TP.HCM phấn đấu vào top 50 đô thị thông minh thế giới 
+2026-03-28 10:33:27,014 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Thụ thai ngoài không gian có khả thi? Kết quả nghiên cứu mới gây bất ngờ
+2026-03-28 10:33:27,014 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 4 người tại Phòng khám phụ sản Helia giả bác sĩ 'vẽ' bệnh, chiếm đoạt hàng chục 
+2026-03-28 10:33:27,014 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Lại có nhiều người ngộ độc do ăn cá nóc ở Cần Thơ
+2026-03-28 10:33:27,014 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đề cử: Dấu ấn lãnh đạo mở ra chặng đường phát triển mới cho Bệnh viện Hùng Vương
+2026-03-28 10:33:27,014 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đang chạy thì đau sốc hông - sườn: Có nguy hiểm không?
+2026-03-28 10:33:27,014 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Chi phí cấy ghép implant nha khoa nước ngoài 5.000 USD, Việt Nam chỉ hơn 1.000 U
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Hơn 70% ca tay chân miệng ở phía Nam, họp bàn phương án kiểm soát bệnh
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Phát hiện nhiều ca mắc viêm não mô cầu: Bộ Y tế đề nghị đảm bảo cách ly, điều tr
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Chế độ ăn nhiều thịt giúp bảo vệ trí não ở nhóm người có nguy cơ di truyền Alzhe
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Cứu được bệnh nhân sau 3 lần ngưng tim
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 3 tháng gần 25.000 ca mắc tay chân miệng, 4 ca tử vong: Bộ Y tế chỉ đạo khẩn
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Bệnh tay chân miệng tăng, vi rút độc lực cao tái xuất: Phòng bệnh thế nào?
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Người cao tuổi sống chung với 4-5 bệnh lý, cần mô hình chăm sóc không chỉ là ‘ch
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Xương cá xuyên qua đường mật, gây đau bụng vàng da kéo dài
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | TP.HCM ghi nhận một sinh viên mắc viêm não mô cầu, theo dõi người tiếp xúc gần
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Bên trong bệnh viện gần 1.500 tỉ đồng hiện đại bậc nhất Việt Nam có gì đặc biệt?
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đề cử: BS Đặng Thị Kim Huyên lan tỏa tri thức y khoa đi cùng ba mẹ trên hành trì
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Bệnh viện Hùng Vương đưa Trung tâm sàn chậu đầu tiên Việt Nam đi vào hoạt động
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 120 nhà khoa học quốc tế đến Gia Lai trao đổi nghiên cứu về cây dược liệu
+2026-03-28 10:33:27,015 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Nam giới vạm vỡ, mạnh 'chuyện ấy' vẫn khó có con, vì sao?
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Mong sớm được khám sức khỏe miễn phí trong năm 2026
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Thấy đau ngực nhẹ người đàn ông tự đi vào viện, rồi đột ngột ngừng tim
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Nhân bản vô tính không thể kéo dài vô hạn, dừng lại ở thế hệ 58
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Dịch vụ... ở cữ
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Bệnh tay chân miệng tăng cấp, 3 ca tử vong
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Mổ khối u xơ tử cung to như bụng bầu song thai những tuần cuối
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 7 người giả danh bác sĩ, tiêm nước muối tăng kích thước dương vật cho khách
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | TP.HCM mở 60 điểm tầm soát bệnh lý chuyên khoa miễn phí, có cả ung thư
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Dùng caffeine ban đêm tưởng tỉnh táo, ai ngờ dễ 'bốc đồng' hơn?
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Ca tay chân miệng TP.HCM tăng, diễn biến phức tạp, ghi nhận chủng vi rút EV71
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đề cử: Vinmec ghép gan thành công cho bệnh nhi 8 tháng tuổi từ người hiến chết n
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Thực hư vụ 'y tá Bệnh viện Nhi đồng 1' bán thuốc dự phòng HIV giả mạo, chưa được
+2026-03-28 10:33:27,016 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | 40 năm gắn bó với trung tâm bảo trợ TP.HCM: 'Cuộc sống tôi đã bớt khó khăn hơn'
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Phát hiện mới: Một thực phẩm quen thuộc giúp loại bỏ vi nhựa khỏi cơ thể
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Cứu sống bệnh nhi bị tan máu bẩm sinh nhờ ghép tế bào gốc từ chị ruột
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Những món ăn giàu vitamin B6 giúp cải thiện tâm trạng, hỗ trợ trao đổi chất
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Chỉ số đường huyết cao là phải kiêng tinh bột, hoa quả ngọt?
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đừng để con 'giật mình' mới hết hồn đi cấp cứu!
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Hiểm họa từ việc nặn mụn: Da mặt bị nhiễm trùng, sẹo rỗ
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Tin tức sáng 25-3: Giá đất nền, nhà riêng đảo chiều giảm; Đề xuất bổ sung thẩm q
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Thu hồi toàn quốc một loại kem dưỡng da
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Trung Quốc: Phát hiện nhiều thương lái dùng hóa chất cho cá 'ngủ' khi vận chuyển
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Nhân viên công tác xã hội: Đồng hành cùng người bệnh bằng những ‘liều thuốc’ khô
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | TP.HCM: Ca mắc bệnh tay chân miệng tăng, một tuần có 2 ca tử vong
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đưa dịch vụ y tế đến làng bản, giúp sản phụ ‘mẹ tròn con vuông’
+2026-03-28 10:33:27,017 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Hơn 55.000 lượt khám chữa bệnh cho người yếu thế tại các trung tâm bảo trợ
+2026-03-28 10:33:27,018 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Vitamin C có thực sự giúp ngừa cảm lạnh?
+2026-03-28 10:33:27,018 | INFO | [NEW] Tuổi Trẻ - Sức khỏe | Đề cử: ThS.BS Đoàn Nhật Trung, bác sĩ gia đình và câu chuyện chăm sóc toàn diện
+2026-03-28 10:33:27,018 | INFO | [DONE] Tuổi Trẻ - Sức khỏe | 50 bài mới
+2026-03-28 10:33:27,047 | INFO | [START] Tuổi Trẻ - Giáo dục
+2026-03-28 10:33:27,071 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:33:27,076 | INFO | [DONE] Tuổi Trẻ - Giải trí | 0 bài mới
+2026-03-28 10:33:27,218 | INFO | [START] Thanh Niên - Thời sự
+2026-03-28 10:33:27,275 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sáng nay tư vấn tuyển sinh hướng nghiệp tại Cà Mau
+2026-03-28 10:33:27,275 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Trường đại học Kiến trúc TP.HCM giảm phương thức xét tuyển
+2026-03-28 10:33:27,275 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Lần đầu tiên có hội thi môn giáo dục thể chất cấp toàn quốc
+2026-03-28 10:33:27,275 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Các trường THPT chuyên Hà Nội công bố lịch thi lớp 10 năm học 2026-2027
+2026-03-28 10:33:27,276 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Ông Nguyễn Văn Phúc thôi giữ chức Thứ trưởng Bộ Giáo dục và Đào tạo
+2026-03-28 10:33:27,276 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Trường đại học Y khoa Phạm Ngọc Thạch tăng học phí cao nhất gần 47%, các trường 
+2026-03-28 10:33:27,276 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Di dời đại học ra ngoại thành - Kỳ 1: Chật vật xoay xở nội thành
+2026-03-28 10:33:27,276 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Khi ngọn lửa được thắp lên giữa lòng 'ngôi sao' tuổi trẻ
+2026-03-28 10:33:27,276 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên Văn Lang học 'viết sáng tạo' cùng nhà văn Nguyễn Đinh Khoa
+2026-03-28 10:33:27,276 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học đại học từ xa cho người bận rộn trong kỷ nguyên số
+2026-03-28 10:33:27,276 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Xếp hạng đại học QS 2026: Lộ diện nhiều gương mặt mới của Việt Nam
+2026-03-28 10:33:27,276 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Hơn 15.000 thí sinh dự đợt 1 kỳ thi năng lực chuyên biệt Trường ĐH Sư phạm TP.HC
+2026-03-28 10:33:27,276 | INFO | [NEW] Tuổi Trẻ - Giáo dục | TP.HCM dự kiến chuyển trụ sở UBND quận 12, Tân Phú cũ thành trường học
+2026-03-28 10:33:27,276 | INFO | [START] Thanh Niên - Thế giới
+2026-03-28 10:33:27,277 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Giám đốc ĐH Bách khoa Hà Nội khen thưởng nam SV đập mái tôn cứu người trong đám 
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Đề thi HS giỏi văn tỉnh Đắk Lắk 'sai chính tả' lan truyền trên mạng xã hội là gi
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 200 thí sinh thi chung kết ảnh Tuổi Xanh tại cảng cá Bình Châu
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nhu cầu nhân lực ngành truyền thông, PR ra sao?
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Báo Tuổi Trẻ tổ chức 3 Ngày hội 'Tự tin vào lớp 10' năm 2026
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Vụ 'tố' doanh nghiệp 'ép tăng ca' khi thực tập: Nhà trường, học sinh nói gì?
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Hà Nội: Hướng dẫn tuyển sinh đầu cấp theo bản đồ số
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Tuyển sinh vào lớp 10 THPT tại Thanh Hóa diễn ra ngày 5 và 6-6
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | TP.HCM chính thức chốt phương án tuyển sinh lớp 1, 6; Lớp 10 được đăng ký tối đa
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Hà Nội công bố lịch thi chi tiết vào lớp 10 năm học 2026-2027
+2026-03-28 10:33:27,279 | INFO | [NEW] Tuổi Trẻ - Giáo dục | TP.HCM 'chốt' ngày thi lớp 10 là 1 và 2-6-2026
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nam sinh đạt giải nhất học sinh giỏi tiếng Anh ở TP.HCM và bí quyết tự học để đạ
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Dạy thêm, học thêm: Siết vẫn 'nóng' vì gốc rễ là thi cử và bằng cấp
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Thi học sinh giỏi lớp 9 ở TP.HCM: 67 học sinh đoạt giải nhất
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 1 trường đại học cam kết hoàn 100% học phí nếu sinh viên không đạt điều kiện về 
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học sinh thiết kế xe lăn có thể leo cầu thang
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Huế: 'Thông tin cô giáo dùng thước gỗ đánh gãy tay học sinh là không đúng sự thậ
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học tại báo Tuổi Trẻ, sinh viên Văn Lang tổ chức tọa đàm 'thực chiến' cùng giám 
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Bị cáo buộc lạm thu hơn 1 tỉ, cựu Hiệu trưởng khóc khai 'dạy thêm vì học sinh, k
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Chi nửa tỉ đồng/người đãi ngộ, Đại học Kinh tế TP.HCM đẩy mạnh hút nhân tài
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Lần đầu tiên có quy định với nhà giáo làm việc toàn thời gian sau khi nghỉ hưu
+2026-03-28 10:33:27,280 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Trường phổ thông Năng khiếu công bố đề minh họa thi lớp 10
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Từ sự tin tưởng của phụ huynh đến thành công của học sinh
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên nhiều trường được nghỉ lễ 30-4 tới 9 ngày
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nam sinh bỏ kinh tế, trúng tuyển tiến sĩ nhân học tại UC Berkeley
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Phụ huynh bức xúc với phí cấp chứng nhận học bơi, trường nói gì?
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Thủ khoa phá mọi kỷ lục thi đánh giá tư duy: Tự học và luyện đề trên mạng
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên làm khẩu trang đi mưa chống mờ kính
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Những người trẻ chọn nghề 'treo mình' lên trời
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Sinh viên phản ánh đi thực tập bị ép tăng ca, nhà trường lên tiếng
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Quyền Bộ trưởng Hoàng Minh Sơn trả lời cử tri về việc xác nhận học bạ thay cấp b
+2026-03-28 10:33:27,281 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Nữ sinh lớp 8 ở Đồng Nai bị đánh hội đồng, công an vào cuộc
+2026-03-28 10:33:27,282 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Cựu hiệu trưởng ở Hà Nội ra tòa vì lạm thu tiền dạy thêm từ 13 năm trước
+2026-03-28 10:33:27,282 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Thủ khoa thi đánh giá tư duy đạt điểm xô đổ mọi kỷ lục
+2026-03-28 10:33:27,282 | INFO | [NEW] Tuổi Trẻ - Giáo dục | Học sinh rơi nước mắt tại tượng đài Giọt nước trong tiết học liên môn
+2026-03-28 10:33:27,282 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 200 học sinh vào chung kết hội thi ảnh Tuổi Xanh 2026
+2026-03-28 10:33:27,282 | INFO | [NEW] Tuổi Trẻ - Giáo dục | 'Đừng xem IELTS là mục tiêu ngắn hạn chỉ phục vụ cho tuyển sinh'
+2026-03-28 10:33:27,282 | INFO | [DONE] Tuổi Trẻ - Giáo dục | 50 bài mới
+2026-03-28 10:33:27,290 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:33:27,482 | INFO | [START] Thanh Niên - Giải trí
+2026-03-28 10:33:27,501 | INFO | [DB INSERT] 50 rows
+2026-03-28 10:33:27,565 | INFO | [DONE] Thanh Niên - Thời sự | 0 bài mới
+2026-03-28 10:33:27,592 | INFO | [DONE] Thanh Niên - Thế giới | 0 bài mới
+2026-03-28 10:33:27,765 | INFO | [DONE] Thanh Niên - Giải trí | 0 bài mới
+2026-03-28 10:33:27,766 | INFO | [START] Thanh Niên - Giáo dục
+2026-03-28 10:33:27,793 | INFO | [START] Thanh Niên - Công nghệ
+2026-03-28 10:33:27,966 | INFO | [START] Tiền Phong - Thời sự
+2026-03-28 10:33:28,039 | INFO | [DONE] Thanh Niên - Giáo dục | 0 bài mới
+2026-03-28 10:33:28,187 | INFO | [DONE] Tiền Phong - Thời sự | 0 bài mới
+2026-03-28 10:33:28,214 | INFO | [DONE] Thanh Niên - Công nghệ | 0 bài mới
+2026-03-28 10:33:28,240 | INFO | [START] Tiền Phong - Pháp luật
+2026-03-28 10:33:28,387 | INFO | [START] Tiền Phong - Kinh tế
+2026-03-28 10:33:28,415 | INFO | [START] Tiền Phong - Giáo dục
+2026-03-28 10:33:28,567 | INFO | [DONE] Tiền Phong - Pháp luật | 0 bài mới
+2026-03-28 10:33:28,746 | INFO | [DONE] Tiền Phong - Giáo dục | 0 bài mới
+2026-03-28 10:33:28,770 | INFO | [START] Tiền Phong - Giải trí
+2026-03-28 10:33:28,771 | INFO | [DONE] Tiền Phong - Kinh tế | 0 bài mới
+2026-03-28 10:33:29,049 | INFO | [NEW] Tiền Phong - Giải trí | Màn trình diễn nghệ thuật xúc động tại Khu tưởng niệm chiến sĩ Gạc Ma
+2026-03-28 10:33:29,050 | INFO | [DONE] Tiền Phong - Giải trí | 1 bài mới
+2026-03-28 10:33:29,262 | INFO | [DB INSERT] 1 rows
+2026-03-28 10:33:29,262 | INFO | === DONE | 202 bài | 10.29s ===
+2026-03-28 10:38:29,363 | INFO | === START CRAWL 36 RSS ===
+2026-03-28 10:38:29,363 | INFO | [START] VnExpress - Thời sự
+2026-03-28 10:38:29,366 | INFO | [START] VnExpress - Kinh doanh
+2026-03-28 10:38:29,368 | INFO | [START] VnExpress - Thế giới
+2026-03-28 10:38:29,552 | INFO | [DONE] VnExpress - Thế giới | 0 bài mới
+2026-03-28 10:38:29,602 | INFO | [DONE] VnExpress - Kinh doanh | 0 bài mới
+2026-03-28 10:38:29,753 | INFO | [START] VnExpress - Giải trí
+2026-03-28 10:38:29,803 | INFO | [START] VnExpress - Sức khỏe
+2026-03-28 10:38:29,974 | INFO | [DONE] VnExpress - Sức khỏe | 0 bài mới
+2026-03-28 10:38:30,180 | INFO | [START] VnExpress - Giáo dục
+2026-03-28 10:38:30,189 | INFO | [DONE] VnExpress - Thời sự | 0 bài mới
+2026-03-28 10:38:30,390 | INFO | [START] VnExpress - Công nghệ
+2026-03-28 10:38:30,609 | INFO | [DONE] VnExpress - Giải trí | 0 bài mới
+2026-03-28 10:38:30,729 | INFO | [DONE] VnExpress - Giáo dục | 0 bài mới
+2026-03-28 10:38:30,810 | INFO | [START] VnExpress - Thể thao
+2026-03-28 10:38:30,878 | INFO | [DONE] VnExpress - Công nghệ | 0 bài mới
+2026-03-28 10:38:30,929 | INFO | [START] Vietnamnet - Thời sự
+2026-03-28 10:38:30,995 | INFO | [DONE] VnExpress - Thể thao | 0 bài mới
+2026-03-28 10:38:31,079 | INFO | [START] Vietnamnet - Thế giới
+2026-03-28 10:38:31,196 | INFO | [START] Vietnamnet - Kinh doanh
+2026-03-28 10:38:32,245 | INFO | [DONE] Vietnamnet - Thời sự | 0 bài mới
+2026-03-28 10:38:32,447 | INFO | [START] Vietnamnet - Công nghệ
+2026-03-28 10:38:32,912 | INFO | [DONE] Vietnamnet - Công nghệ | 0 bài mới
+2026-03-28 10:38:33,112 | INFO | [START] Vietnamnet - Đời sống
+2026-03-28 10:38:33,915 | INFO | [DONE] Vietnamnet - Thế giới | 0 bài mới
+2026-03-28 10:38:34,081 | INFO | [DONE] Vietnamnet - Kinh doanh | 0 bài mới
+2026-03-28 10:38:34,138 | INFO | [START] Vietnamnet - Giải trí
+2026-03-28 10:38:34,283 | INFO | [START] Vietnamnet - Giáo dục
+2026-03-28 10:38:34,942 | INFO | [DONE] Vietnamnet - Đời sống | 0 bài mới
+2026-03-28 10:38:35,144 | INFO | [START] Vietnamnet - Thể thao
+2026-03-28 10:38:36,449 | INFO | [NEW] Vietnamnet - Giáo dục | Trường đại học tiên phong nghiên cứu, hợp tác phát triển Sâm Ngọc Linh
+2026-03-28 10:38:36,482 | INFO | [DONE] Vietnamnet - Giáo dục | 1 bài mới
+2026-03-28 10:38:36,628 | INFO | [NEW] Vietnamnet - Giải trí | LyLy - Vĩnh Đam tình cảm hội ngộ, &apos;đổi đời&apos; sau phim 450 tỷ của Trấn T
+2026-03-28 10:38:36,635 | INFO | [DONE] Vietnamnet - Giải trí | 1 bài mới
+2026-03-28 10:38:36,705 | INFO | [START] Người Đưa Tin - Thời sự
+2026-03-28 10:38:36,849 | INFO | [START] Người Đưa Tin - Pháp luật
+2026-03-28 10:38:37,096 | INFO | [DONE] Vietnamnet - Thể thao | 0 bài mới
+2026-03-28 10:38:37,096 | WARNING | [HTTP 404] https://nguoiduatin.vn/rss/thoi-su.rss
+2026-03-28 10:38:37,098 | ERROR | [FETCH FAIL] https://nguoiduatin.vn/rss/thoi-su.rss
+2026-03-28 10:38:37,098 | INFO | [START] Người Đưa Tin - Kinh doanh
+2026-03-28 10:38:37,299 | INFO | [START] Người Đưa Tin - Giải trí
+2026-03-28 10:38:37,365 | INFO | [DONE] Người Đưa Tin - Pháp luật | 0 bài mới
+2026-03-28 10:38:37,490 | WARNING | [HTTP 404] https://nguoiduatin.vn/rss/kinh-doanh.rss
+2026-03-28 10:38:37,492 | ERROR | [FETCH FAIL] https://nguoiduatin.vn/rss/kinh-doanh.rss
+2026-03-28 10:38:37,494 | INFO | [START] Tuổi Trẻ - Thời sự
+2026-03-28 10:38:37,565 | INFO | [START] Tuổi Trẻ - Thế giới
+2026-03-28 10:38:37,621 | INFO | [DONE] Tuổi Trẻ - Thời sự | 0 bài mới
+2026-03-28 10:38:37,722 | INFO | [DONE] Người Đưa Tin - Giải trí | 0 bài mới
+2026-03-28 10:38:37,741 | INFO | [DONE] Tuổi Trẻ - Thế giới | 0 bài mới
+2026-03-28 10:38:37,822 | INFO | [START] Tuổi Trẻ - Kinh doanh
+2026-03-28 10:38:37,932 | INFO | [START] Tuổi Trẻ - Giải trí
+2026-03-28 10:38:37,942 | INFO | [START] Tuổi Trẻ - Sức khỏe
+2026-03-28 10:38:38,058 | INFO | [DONE] Tuổi Trẻ - Kinh doanh | 0 bài mới
+2026-03-28 10:38:38,222 | INFO | [DONE] Tuổi Trẻ - Giải trí | 0 bài mới
+2026-03-28 10:38:38,231 | INFO | [DONE] Tuổi Trẻ - Sức khỏe | 0 bài mới
+2026-03-28 10:38:38,259 | INFO | [START] Tuổi Trẻ - Giáo dục
+2026-03-28 10:38:38,423 | INFO | [START] Thanh Niên - Thời sự
+2026-03-28 10:38:38,432 | INFO | [START] Thanh Niên - Thế giới
+2026-03-28 10:38:38,563 | INFO | [DONE] Tuổi Trẻ - Giáo dục | 0 bài mới
+2026-03-28 10:38:38,655 | INFO | [DONE] Thanh Niên - Thế giới | 0 bài mới
+2026-03-28 10:38:38,764 | INFO | [START] Thanh Niên - Giải trí
+2026-03-28 10:38:38,825 | INFO | [DONE] Thanh Niên - Thời sự | 0 bài mới
+2026-03-28 10:38:38,856 | INFO | [START] Thanh Niên - Giáo dục
+2026-03-28 10:38:39,026 | INFO | [START] Thanh Niên - Công nghệ
+2026-03-28 10:38:39,064 | INFO | [DONE] Thanh Niên - Giải trí | 0 bài mới
+2026-03-28 10:38:39,147 | INFO | [DONE] Thanh Niên - Giáo dục | 0 bài mới
+2026-03-28 10:38:39,265 | INFO | [START] Tiền Phong - Thời sự
+2026-03-28 10:38:39,347 | INFO | [START] Tiền Phong - Pháp luật
+2026-03-28 10:38:39,481 | INFO | [DONE] Thanh Niên - Công nghệ | 0 bài mới
+2026-03-28 10:38:39,521 | INFO | [DONE] Tiền Phong - Thời sự | 0 bài mới
+2026-03-28 10:38:39,661 | INFO | [DONE] Tiền Phong - Pháp luật | 0 bài mới
+2026-03-28 10:38:39,681 | INFO | [START] Tiền Phong - Kinh tế
+2026-03-28 10:38:39,722 | INFO | [START] Tiền Phong - Giáo dục
+2026-03-28 10:38:39,861 | INFO | [START] Tiền Phong - Giải trí
+2026-03-28 10:38:39,992 | INFO | [DONE] Tiền Phong - Kinh tế | 0 bài mới
+2026-03-28 10:38:40,029 | INFO | [DONE] Tiền Phong - Giáo dục | 0 bài mới
+2026-03-28 10:38:40,149 | INFO | [DONE] Tiền Phong - Giải trí | 0 bài mới
+2026-03-28 10:38:40,364 | INFO | [DB INSERT] 2 rows
+2026-03-28 10:38:40,364 | INFO | === DONE | 2 bài | 11.0s ===
